@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/home.css?v=4">
+  <link rel="stylesheet" href="/home.css?v=5">
 </head>
 <body>
   <!-- TOP NAVIGATION -->
@@ -19,14 +19,14 @@
         <img class="site-brand__logo" src="/assets/logo-bsc.png" alt="Logo Belitang Swimming Club" width="44" height="44">
         <span>
           <span class="site-brand__name">Belitang Swimming Club</span>
-          <span class="site-brand__sub">Akademi Renang Belitang</span>
+          <span class="site-brand__sub">BSC JUARA</span>
         </span>
       </a>
 
       <nav class="site-links" aria-label="Navigasi utama">
         <a href="#beranda" class="is-active">Beranda</a>
         <a href="#kelas">Kelas &amp; Biaya</a>
-        <a href="#tentang">Tentang</a>
+        <a href="#jadwal">Jadwal</a>
         <a href="#galeri">Galeri</a>
         <a href="#pelatih">Pelatih</a>
       </nav>
@@ -43,7 +43,7 @@
     <nav id="mobileMenu" class="mobile-menu" aria-label="Menu ponsel" hidden>
       <a href="#beranda">Beranda</a>
       <a href="#kelas">Kelas &amp; Biaya</a>
-      <a href="#tentang">Tentang BSC</a>
+      <a href="#jadwal">Jadwal &amp; Lokasi</a>
       <a href="#galeri">Galeri Kegiatan</a>
       <a href="#pelatih">Tim Pelatih</a>
       <a href="#daftar">Daftar Latihan</a>
@@ -62,7 +62,7 @@
           <h1 id="heroHeading" class="hero__title">
             Latih Teknik.
             Bangun Percaya Diri.
-            <span class="hero__title-accent">Raih Prestasi.</span>
+            <span class="hero__title-accent">BSC JUARA!</span>
           </h1>
           <p class="hero__lede">Les renang terarah di Belitang dari kelas Basic hingga Prestasi Champion.</p>
           <div class="hero__actions">
@@ -246,6 +246,59 @@
       </div>
     </section>
 
+    <!-- JADWAL & LOKASI LATIHAN -->
+    <section id="jadwal" class="band">
+      <div class="container">
+        <div class="section-center">
+          <h2 class="section-title">Tempat dan Waktu Latihan</h2>
+          <div class="section-bar" aria-hidden="true"></div>
+          <p class="section-sub">Tiga lokasi kolam latihan rutin Belitang Swimming Club.</p>
+        </div>
+
+        <div class="schedule-grid">
+          <article class="schedule-card">
+            <div class="schedule-card__head">
+              <span class="schedule-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <h3 class="schedule-card__place">Sidomakmur Ruber</h3>
+            </div>
+            <ul class="schedule-list">
+              <li><span>Jumat</span><span class="schedule-time">15.30 WIB</span></li>
+              <li><span>Sabtu</span><span class="schedule-time">15.30 WIB</span></li>
+              <li><span>Minggu</span><span class="schedule-time">15.30 WIB</span></li>
+            </ul>
+          </article>
+
+          <article class="schedule-card">
+            <div class="schedule-card__head">
+              <span class="schedule-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <h3 class="schedule-card__place">BK 3 Indomunik</h3>
+            </div>
+            <ul class="schedule-list">
+              <li><span>Rabu</span><span class="schedule-time">15.30 WIB</span></li>
+              <li><span>Sabtu</span><span class="schedule-time">11.00 WIB</span></li>
+            </ul>
+          </article>
+
+          <article class="schedule-card">
+            <div class="schedule-card__head">
+              <span class="schedule-card__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <h3 class="schedule-card__place">BK 0 Danu Tirta</h3>
+            </div>
+            <ul class="schedule-list">
+              <li><span>Sabtu</span><span class="schedule-time">14.00 WIB</span></li>
+              <li><span>Minggu</span><span class="schedule-time">07.00 WIB</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- REAL BSC PHOTO GALLERY -->
     <section id="galeri" class="band band--tinted">
       <div class="container">
@@ -353,7 +406,7 @@
             <img class="site-brand__logo" src="/assets/logo-bsc.png" alt="Logo Belitang Swimming Club" width="44" height="44">
             <span>
               <span class="site-brand__name" style="color:var(--color-accent-ink);">Belitang Swimming Club</span>
-              <span class="site-brand__sub">Akademi Renang Belitang</span>
+              <span class="site-brand__sub">BSC JUARA</span>
             </span>
           </a>
           <p>Membina perenang muda yang berani, sehat, dan berprestasi di Belitang.</p>
