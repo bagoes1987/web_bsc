@@ -1,11 +1,24 @@
-// Shared Supabase REST helper for Vercel Serverless Functions
-// Uses native fetch (Node 18+) so zero npm dependencies are required.
+const fs = require('fs');
+const path = require('path');
 
 const SUPABASE_URL = process.env.SUPABASE_URL || '';
 const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_ANON_KEY || '';
 
 function isConfigured() {
   return Boolean(SUPABASE_URL && SUPABASE_KEY);
+}
+
+let cachedSeed = null;
+function getSeedDB() {
+  if (!cachedSeed) {
+    try {
+      const p = path.join(process.cwd(), 'data', 'database.json');
+      cachedSeed = JSON.parse(fs.readFileSync(p, 'utf8'));
+    } catch {
+      cachedSeed = { students: [], invoices: [], attendance: [], coaches: [] };
+    }
+  }
+  return cachedSeed;
 }
 
 async function sbFetch(table, { method = 'GET', query = '', body = null, prefer = '' } = {}) {
@@ -34,4 +47,4 @@ async function sbFetch(table, { method = 'GET', query = '', body = null, prefer 
   return json;
 }
 
-module.exports = { isConfigured, sbFetch };
+module.exports = { isConfigured, sbFetch, getSeedDB };

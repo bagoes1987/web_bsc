@@ -1,4 +1,4 @@
-const { isConfigured, sbFetch } = require('./_supabase');
+const { isConfigured, sbFetch, getSeedDB } = require('./_supabase');
 
 function toDbInvoice(b) {
   return {
@@ -25,7 +25,7 @@ function toDbInvoice(b) {
     bank_account2: b.bankAccount2 || '015201037660501',
     bank_holder2: b.bankHolder2 || 'Arianto',
     coach_signature: b.coachSignature || 'Pengurus Belitang Swimming Club',
-    club_website: b.clubWebsite || '',
+    club_website: b.clubWebsite || 'https://bscokutimur.vercel.app',
     notes: b.notes || '',
     quota_added: Number(b.addQuota) || 0,
     saved_at: new Date().toISOString()
@@ -67,7 +67,26 @@ function fromDbInvoice(r) {
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   if (!isConfigured()) {
-    return res.status(503).json({ ok: false, error: 'Supabase belum dikonfigurasi di Vercel.' });
+    const db = getSeedDB();
+    db.invoices = db.invoices || [];
+    if (req.method === 'GET') {
+      return res.status(200).json({ ok: true, data: db.invoices });
+    }
+    if (req.method === 'POST') {
+      const body = typeof req.body === 'string' ? JSON.parse(req.body) : (req.body || {});
+      if (!body.invNumber) return res.status(400).json({ ok: false, error: 'Nomor invoice wajib diisi.' });
+      const rec = { ...body, savedAt: new Date().toISOString() };
+      const idx = db.invoices.findIndex((i) => i.invNumber === rec.invNumber);
+      if (idx >= 0) db.invoices[idx] = rec;
+      else db.invoices.unshift(rec);
+      return res.status(200).json({ ok: true, data: rec });
+    }
+    if (req.method === 'DELETE') {
+      const invNumber = req.query.invNumber;
+      db.invoices = db.invoices.filter((i) => i.invNumber !== invNumber);
+      return res.status(200).json({ ok: true });
+    }
+    return res.status(405).json({ ok: false, error: 'Method not allowed' });
   }
   try {
     if (req.method === 'GET') {

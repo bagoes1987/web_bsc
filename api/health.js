@@ -1,13 +1,18 @@
-const { isConfigured, sbFetch } = require('./_supabase');
+const { isConfigured, sbFetch, getSeedDB } = require('./_supabase');
 
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   if (!isConfigured()) {
+    const db = getSeedDB();
     return res.status(200).json({
       ok: true,
-      mode: 'vercel-unconfigured',
-      label: 'Online (Belum terhubung Supabase)',
-      hint: 'Tambahkan SUPABASE_URL dan SUPABASE_ANON_KEY di Vercel Environment Variables.'
+      mode: 'vercel-demo',
+      label: 'Online (Mode Data Awal — Hubungkan Supabase untuk Simpan Permanen)',
+      counts: {
+        students: (db.students || []).length,
+        invoices: (db.invoices || []).length,
+        attendance: (db.attendance || []).length
+      }
     });
   }
   try {
