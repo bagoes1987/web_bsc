@@ -2,8 +2,8 @@
  * paper: oklch(97.2% 0.014 222) · accent: oklch(57% 0.195 32) · display: Plus Jakarta Sans · body: Nunito · hero: compact ocean-blue command banner with live database indicator · nav: top bar with BSC crest and four workspace tabs · footer: compact club status bar · imagery: BSC crest logo and live A4 invoice preview · signature: one-click student quota renewal straight into live A4 WhatsApp invoice
  * axes: light/grotesk-rounded/chromatic-coral · posture: aquatic-surface · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P5 H5 E5 S5 R4 V5 · weakest: R, kept quick-action chips tight and removed redundant decorative circles so data tables stay effortless to scan */
-@import url("./tokens.css?v=3");
-@import url("./base.css?v=3");
+@import url("./tokens.css?v=9");
+@import url("./base.css?v=9");
 
 /* ============================================================
    TOP NAVIGATION BAR

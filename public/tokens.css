@@ -85,16 +85,17 @@
   --color-error-soft: oklch(94% 0.042 25);
   --color-backdrop: oklch(18% 0.05 242 / 0.55);
 
-  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-body: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-outlier: var(--font-body);
 
   --radius-sm: 10px;
-  --radius-card: 16px;
+  --radius-card: 18px;
   --radius-lg: 24px;
   --radius-pill: 999px;
   --rule-hair: 1px;
-  --shadow-card: 0 12px 32px oklch(25% 0.065 250 / 0.08);
-  --shadow-raised: 0 18px 42px oklch(25% 0.075 250 / 0.13);
-  --tracking-display: -0.025em;
+  --shadow-nav: 0 4px 20px oklch(22% 0.065 252 / 0.06);
+  --shadow-card: 0 10px 28px oklch(22% 0.065 252 / 0.08);
+  --shadow-raised: 0 18px 44px oklch(22% 0.08 252 / 0.14);
+  --tracking-display: -0.028em;
 }
