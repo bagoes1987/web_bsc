@@ -14,14 +14,14 @@
   --text-sm: 0.875rem;
   --text-md: 1rem;
   --text-lg: 1.1875rem;
-  --text-xl: 1.5rem;
-  --text-2xl: 1.875rem;
-  --text-3xl: 2.25rem;
-  --text-display-s: clamp(1.75rem, 2.2vw + 0.75rem, 2.5rem);
-  --text-display: clamp(2rem, 3vw + 0.75rem, 3rem);
-  --text-section: clamp(1.5rem, 1.8vw + 0.75rem, 2.125rem);
-  --text-title: clamp(1.125rem, 0.6vw + 0.875rem, 1.375rem);
-  --text-lead: clamp(1rem, 0.3vw + 0.9rem, 1.125rem);
+  --text-xl: 1.45rem;
+  --text-2xl: 1.9rem;
+  --text-3xl: 2.35rem;
+  --text-display-s: clamp(1.85rem, 2.4vw + 0.75rem, 2.65rem);
+  --text-display: clamp(2.25rem, 3.6vw + 0.85rem, 3.55rem);
+  --text-section: clamp(1.65rem, 2vw + 0.75rem, 2.4rem);
+  --text-title: clamp(1.125rem, 0.6vw + 0.875rem, 1.35rem);
+  --text-lead: clamp(1.02rem, 0.35vw + 0.9rem, 1.18rem);
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
@@ -30,11 +30,11 @@
   --dur-short: 200ms;
   --dur-long: 380ms;
 
-  --container: 1440px;
+  --container: 1360px;
   --gutter: 32px;
   --gap-columns: 24px;
   --section-gap-s: 48px;
-  --section-gap: 64px;
+  --section-gap: 72px;
   --section-gap-l: 96px;
 
   --z-base: 1;
@@ -46,27 +46,36 @@
   --z-toast: 500;
   --z-tooltip: 600;
 
-  /* Aquatic-Coral Palette inspired by Pinterest swimming studio + LOGO BSC.png */
-  --color-paper: oklch(97.2% 0.014 222);
-  --color-paper-2: oklch(93.8% 0.028 222);
-  --color-paper-3: oklch(89.5% 0.046 222);
-  --color-surface: oklch(99.2% 0.005 222);
+  /* Aqua Elite + Belitang Swimming Club Palette (OKLCH) */
+  --color-paper: oklch(99.3% 0.004 228);
+  --color-paper-2: oklch(96.4% 0.015 232);
+  --color-paper-3: oklch(92.2% 0.032 232);
+  --color-surface: oklch(99.6% 0.003 228);
 
-  --color-ocean: oklch(53% 0.145 234);
-  --color-ocean-hover: oklch(47% 0.145 234);
-  --color-ocean-deep: oklch(30% 0.092 244);
-  --color-ocean-soft: oklch(92% 0.042 224);
+  --color-ocean: oklch(52% 0.155 234);
+  --color-ocean-hover: oklch(45% 0.155 234);
+  --color-ocean-deep: oklch(25% 0.088 254);
+  --color-navy-footer: oklch(19% 0.072 254);
+  --color-ocean-soft: oklch(93.5% 0.032 230);
 
-  --color-ink: oklch(22% 0.055 242);
-  --color-ink-2: oklch(40% 0.045 238);
-  --color-muted: oklch(52% 0.035 235);
-  --color-rule: oklch(86% 0.028 224);
+  --color-hero-mist: oklch(99.4% 0.004 228 / 0.95);
+  --color-hero-mist-mid: oklch(99.4% 0.004 228 / 0.72);
+  --color-hero-glass: oklch(99.4% 0.004 228 / 0.88);
+  --color-navy-scrim: oklch(22% 0.082 254 / 0.95);
+  --color-navy-scrim-mid: oklch(22% 0.082 254 / 0.72);
+  --color-footer-border: oklch(34% 0.065 250);
+  --color-footer-ink: oklch(86% 0.022 232);
 
-  --color-accent: oklch(57% 0.195 32);
-  --color-accent-hover: oklch(51% 0.195 32);
-  --color-accent-soft: oklch(94% 0.045 34);
-  --color-accent-ink: oklch(99% 0.005 220);
-  --color-focus: oklch(48% 0.155 235);
+  --color-ink: oklch(23% 0.065 252);
+  --color-ink-2: oklch(42% 0.042 246);
+  --color-muted: oklch(54% 0.032 242);
+  --color-rule: oklch(88% 0.022 232);
+
+  --color-accent: oklch(52% 0.155 234);
+  --color-accent-hover: oklch(45% 0.155 234);
+  --color-accent-soft: oklch(94% 0.035 232);
+  --color-accent-ink: oklch(99.4% 0.004 228);
+  --color-focus: oklch(48% 0.155 236);
 
   --color-success: oklch(46% 0.135 160);
   --color-success-soft: oklch(93% 0.045 160);
@@ -81,11 +90,11 @@
   --font-outlier: var(--font-body);
 
   --radius-sm: 10px;
-  --radius-card: 20px;
-  --radius-lg: 28px;
+  --radius-card: 16px;
+  --radius-lg: 24px;
   --radius-pill: 999px;
   --rule-hair: 1px;
-  --shadow-card: 0 10px 30px oklch(30% 0.06 238 / 0.07);
-  --shadow-raised: 0 16px 38px oklch(30% 0.08 238 / 0.12);
-  --tracking-display: -0.02em;
+  --shadow-card: 0 12px 32px oklch(25% 0.065 250 / 0.08);
+  --shadow-raised: 0 18px 42px oklch(25% 0.075 250 / 0.13);
+  --tracking-display: -0.025em;
 }
