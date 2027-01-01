@@ -25,9 +25,11 @@ async function sbFetch(table, { method = 'GET', query = '', body = null, prefer 
   const url = `${SUPABASE_URL.replace(/\/$/, '')}/rest/v1/${table}${query ? '?' + query : ''}`;
   const headers = {
     apikey: SUPABASE_KEY,
-    Authorization: `Bearer ${SUPABASE_KEY}`,
     'Content-Type': 'application/json'
   };
+  if (SUPABASE_KEY.startsWith('eyJ')) {
+    headers.Authorization = `Bearer ${SUPABASE_KEY}`;
+  }
   if (prefer) headers.Prefer = prefer;
   const res = await fetch(url, {
     method,
