@@ -190,15 +190,21 @@
     $('parentPhone').value = stu.no_wa || '';
     showSelectedStudentHint(stu);
 
-    // Suggest default package based on class
+    // Suggest default package based on official BSC classes
     if (stu.kelas === 'Fun') {
-      state.items = [{ desc: 'Kelas Fun (1 Pertemuan)', qty: 1, price: 25000 }];
+      state.items = [{ desc: 'Prestasi Fun (1 Pertemuan)', qty: 1, price: 25000 }];
       $('addQuota').value = 1;
     } else if (stu.kelas === 'Prestasi') {
-      state.items = [{ desc: 'Kelas Champion (1 Pertemuan)', qty: 10, price: 30000 }];
-      $('addQuota').value = 10;
+      state.items = [{ desc: 'Prestasi Champion (1 Pertemuan)', qty: 1, price: 30000 }];
+      $('addQuota').value = 1;
+    } else if (stu.kelas === 'Private') {
+      state.items = [{ desc: 'Kelas Private (1 Pertemuan)', qty: 1, price: 50000 }];
+      $('addQuota').value = 1;
+    } else if (stu.kelas === 'Basic') {
+      state.items = [{ desc: 'Kelas Basic', qty: 1, price: 250000 }];
+      $('addQuota').value = 12;
     } else {
-      state.items = [{ desc: 'Les Pemula (12 Pertemuan)', qty: 1, price: 250000 }];
+      state.items = [{ desc: 'Kelas Pemula', qty: 1, price: 250000 }];
       $('addQuota').value = 12;
     }
     renderItemInputs();
@@ -403,7 +409,7 @@
     if (d.bankName || d.bankAccount) msg += `1. ${d.bankName} - ${d.bankAccount} (a.n. ${d.bankHolder})\n`;
     if (d.bankName2 || d.bankAccount2) msg += `2. ${d.bankName2} - ${d.bankAccount2} (a.n. ${d.bankHolder2})\n`;
     if (d.notes) msg += `\nCatatan: ${d.notes}\n`;
-    msg += `\nTerima kasih bersama *Belitang Swimming Club*!`;
+    msg += `\nWebsite: https://bscokutimur.vercel.app\nTerima kasih bersama *Belitang Swimming Club — BSC JUARA*!`;
     return msg;
   }
 

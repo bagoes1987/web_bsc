@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=9">
+  <link rel="stylesheet" href="/styles.css?v=11">
 </head>
 <body>
   <!-- ADMIN LOGIN GATE -->
@@ -311,46 +311,49 @@
           </div>
         </div>
 
-        <!-- PREVIEW A4 KANAN -->
+        <!-- PREVIEW A4 KANAN (EXECUTIVE INVOICE) -->
         <div class="preview-sticky">
           <div class="a4-paper" id="invoicePreviewArea">
             <div class="a4-header">
               <div class="a4-brand">
                 <img class="a4-logo" src="/assets/logo-bsc.png" alt="Logo Belitang Swimming Club" width="64" height="64">
                 <div>
-                  <h2 style="font-size:var(--text-xl);color:var(--color-accent-ink);">Belitang Swimming Club</h2>
-                  <p style="font-size:var(--text-xs);color:var(--color-ocean-soft);">Invoice Pembayaran Les Renang</p>
+                  <h2 class="a4-club-name">Belitang Swimming Club</h2>
+                  <p class="a4-club-sub">BSC JUARA · bscokutimur.vercel.app</p>
+                  <p class="a4-club-sub">IG: @belitangswimmingclub_010122 · TikTok: @bsc_disdikbud</p>
                 </div>
               </div>
-              <div class="text-right">
-                <div style="font-family:var(--font-display);font-weight:800;font-size:var(--text-lg);" id="prevInvNumber">#BSC-2027-001</div>
+              <div class="a4-header__right">
+                <span class="a4-doc-label">Invoice Pembayaran</span>
+                <div class="a4-inv-num num" id="prevInvNumber">#BSC-2027-001</div>
                 <span class="pill pill--warn" id="prevStatusBadge">Belum Lunas</span>
               </div>
             </div>
 
             <div class="a4-body">
               <div class="a4-meta-grid">
-                <div>
-                  <div class="panel__sub">Ditagihkan kepada</div>
-                  <div style="font-weight:800;color:var(--color-ocean-deep);font-size:var(--text-md);" id="prevStudentName">-</div>
-                  <div class="panel__sub">Wali: <span id="prevParentName">-</span></div>
-                  <div class="panel__sub">WA: <span id="prevParentPhone">-</span></div>
+                <div class="a4-meta-box">
+                  <div class="a4-meta-label">Ditagihkan Kepada</div>
+                  <div class="a4-student-name" id="prevStudentName">-</div>
+                  <div class="a4-meta-row"><span>Wali Murid</span><strong id="prevParentName">-</strong></div>
+                  <div class="a4-meta-row"><span>WhatsApp</span><strong class="num" id="prevParentPhone">-</strong></div>
                 </div>
-                <div class="text-right">
-                  <div class="panel__sub">Tanggal: <strong id="prevInvDate">-</strong></div>
-                  <div class="panel__sub" id="prevDueDateRow">Jatuh tempo: <strong id="prevInvDueDate">-</strong></div>
-                  <div class="panel__sub">Periode: <strong id="prevLessonPeriod">-</strong></div>
+                <div class="a4-meta-box">
+                  <div class="a4-meta-label">Informasi Tagihan</div>
+                  <div class="a4-meta-row"><span>Tanggal</span><strong id="prevInvDate">-</strong></div>
+                  <div class="a4-meta-row" id="prevDueDateRow"><span>Jatuh Tempo</span><strong id="prevInvDueDate">-</strong></div>
+                  <div class="a4-meta-row"><span>Periode</span><strong id="prevLessonPeriod">-</strong></div>
                 </div>
               </div>
 
-              <div class="table-wrap">
-                <table class="data-table">
+              <div class="table-wrap a4-table-wrap">
+                <table class="data-table a4-table">
                   <thead>
                     <tr>
-                      <th>Paket Les Renang</th>
+                      <th>Deskripsi Paket Les</th>
                       <th class="text-center">Qty</th>
-                      <th class="text-right">Harga</th>
-                      <th class="text-right">Subtotal</th>
+                      <th class="text-right">Harga Satuan</th>
+                      <th class="text-right">Jumlah</th>
                     </tr>
                   </thead>
                   <tbody id="prevItemsBody">
@@ -359,52 +362,57 @@
                 </table>
               </div>
 
-              <div class="a4-summary">
-                <div class="a4-summary__row">
-                  <span>Subtotal</span>
-                  <strong class="num" id="prevSubtotal">Rp 0</strong>
+              <div class="a4-bottom-grid">
+                <div class="a4-pay-col">
+                  <div class="a4-meta-label">Transfer Pembayaran Resmi</div>
+                  <div class="a4-banks">
+                    <div class="a4-bank-box">
+                      <span class="a4-bank-name" id="prevBankName">SeaBank</span>
+                      <div class="a4-bank-acc num" id="prevBankAccount">901596221990</div>
+                      <div class="a4-bank-holder">a.n. <span id="prevBankHolder">Arianto</span></div>
+                    </div>
+                    <div class="a4-bank-box" id="prevBank2Box">
+                      <span class="a4-bank-name" id="prevBankName2">BRI</span>
+                      <div class="a4-bank-acc num" id="prevBankAccount2">015201037660501</div>
+                      <div class="a4-bank-holder">a.n. <span id="prevBankHolder2">Arianto</span></div>
+                    </div>
+                  </div>
+                  <p class="a4-notes" id="prevNotes"></p>
                 </div>
-                <div class="a4-summary__row" id="prevDiscountRow" hidden>
-                  <span>Diskon</span>
-                  <strong class="num" id="prevDiscountAmount">- Rp 0</strong>
-                </div>
-                <div class="a4-summary__row a4-summary__total">
-                  <span>Total Tagihan</span>
-                  <span class="num" id="prevGrandTotal">Rp 0</span>
-                </div>
-                <div class="a4-summary__row" id="prevDpRow" hidden>
-                  <span>DP Dibayar</span>
-                  <strong class="num" id="prevDpAmount">- Rp 0</strong>
-                </div>
-                <div class="a4-summary__row">
-                  <span id="prevBalanceLabel">Harus Dibayar</span>
-                  <strong class="num" id="prevBalanceAmount">Rp 0</strong>
+
+                <div class="a4-summary">
+                  <div class="a4-summary__row">
+                    <span>Subtotal</span>
+                    <strong class="num" id="prevSubtotal">Rp 0</strong>
+                  </div>
+                  <div class="a4-summary__row" id="prevDiscountRow" hidden>
+                    <span>Diskon</span>
+                    <strong class="num" id="prevDiscountAmount">- Rp 0</strong>
+                  </div>
+                  <div class="a4-summary__row a4-summary__total">
+                    <span>Total Tagihan</span>
+                    <span class="num" id="prevGrandTotal">Rp 0</span>
+                  </div>
+                  <div class="a4-summary__row" id="prevDpRow" hidden>
+                    <span>DP Dibayar</span>
+                    <strong class="num" id="prevDpAmount">- Rp 0</strong>
+                  </div>
+                  <div class="a4-summary__balance">
+                    <span id="prevBalanceLabel">Harus Dibayar</span>
+                    <strong class="num" id="prevBalanceAmount">Rp 0</strong>
+                  </div>
                 </div>
               </div>
-
-              <div class="a4-banks">
-                <div class="a4-bank-box">
-                  <strong id="prevBankName">SeaBank</strong>
-                  <div class="num" style="font-size:var(--text-md);font-weight:800;color:var(--color-ocean-deep);" id="prevBankAccount">901596221990</div>
-                  <div>a.n. <span id="prevBankHolder">Arianto</span></div>
-                </div>
-                <div class="a4-bank-box" id="prevBank2Box">
-                  <strong id="prevBankName2">BRI</strong>
-                  <div class="num" style="font-size:var(--text-md);font-weight:800;color:var(--color-ocean-deep);" id="prevBankAccount2">015201037660501</div>
-                  <div>a.n. <span id="prevBankHolder2">Arianto</span></div>
-                </div>
-              </div>
-
-              <p class="panel__sub" id="prevNotes"></p>
             </div>
 
             <div class="a4-footer">
-              <div>
-                <div>Terima kasih atas kepercayaan bergabung bersama Belitang Swimming Club.</div>
+              <div class="a4-footer__note">
+                <strong>Belitang Swimming Club — BSC JUARA</strong>
+                <div>Terima kasih atas kepercayaan bergabung bersama kami.</div>
               </div>
-              <div class="text-right">
-                <div id="prevSignDate">-</div>
-                <div style="margin-top:var(--space-lg);font-weight:800;color:var(--color-ocean-deep);" id="prevCoachSignature">Pengurus Belitang Swimming Club</div>
+              <div class="a4-footer__sign">
+                <div>Belitang, <span id="prevSignDate">-</span></div>
+                <div class="a4-sign-line" id="prevCoachSignature">Pengurus Belitang Swimming Club</div>
               </div>
             </div>
           </div>
@@ -585,6 +593,6 @@
   <div class="toast no-print" id="toastEl" role="status" aria-live="polite"></div>
   </div>
 
-  <script src="/app.js?v=10"></script>
+  <script src="/app.js?v=11"></script>
 </body>
 </html>
