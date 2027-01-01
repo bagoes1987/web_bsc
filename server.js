@@ -238,6 +238,7 @@ const server = http.createServer(async (req, res) => {
 
     let reqPath = decodeURIComponent(urlObj.pathname);
     if (reqPath === '/') reqPath = '/index.html';
+    if (reqPath === '/admin' || reqPath === '/admin/') reqPath = '/admin.html';
     const safePath = path.normalize(reqPath).replace(/^(\.\.[\/\\])+/, '');
     let filePath = path.join(PUBLIC_DIR, safePath);
 
