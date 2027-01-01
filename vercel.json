@@ -1,6 +1,12 @@
 {
   "version": 2,
+  "framework": null,
   "buildCommand": "",
   "outputDirectory": "public",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "functions": {
+    "api/*.js": {
+      "includeFiles": "data/database.json"
+    }
+  }
 }
