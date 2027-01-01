@@ -12,6 +12,32 @@
   <link rel="stylesheet" href="/styles.css?v=9">
 </head>
 <body>
+  <!-- ADMIN LOGIN GATE -->
+  <section id="adminLoginGate" class="login-gate no-print" aria-labelledby="loginTitle">
+    <div class="login-card">
+      <div class="login-card__head">
+        <img src="/assets/logo-bsc.png" alt="Logo Belitang Swimming Club" width="64" height="64">
+        <h1 id="loginTitle" class="panel__title">Portal Admin BSC</h1>
+        <p class="panel__sub">Masuk untuk mengelola absensi, data siswa, dan invoice pembayaran.</p>
+      </div>
+      <form id="adminLoginForm" class="view-panel" style="gap:var(--space-sm);">
+        <div class="field">
+          <label class="field__label" for="loginUsername">Username</label>
+          <input class="input" id="loginUsername" type="text" autocomplete="username" required placeholder="admin" value="admin">
+        </div>
+        <div class="field">
+          <label class="field__label" for="loginPassword">Password</label>
+          <input class="input" id="loginPassword" type="password" autocomplete="current-password" required placeholder="Masukkan password pengurus">
+        </div>
+        <p id="loginError" class="panel__sub" style="color:var(--color-error);font-weight:700;" role="alert" hidden></p>
+        <button type="submit" class="btn" id="loginSubmitBtn" style="width:100%;">Masuk Portal Admin</button>
+        <a href="/" class="btn btn--soft" style="width:100%;">Kembali ke Website Utama</a>
+      </form>
+    </div>
+  </section>
+
+  <!-- ADMIN APP SHELL (Shown after login) -->
+  <div id="adminAppShell" hidden>
   <!-- TOP NAVIGATION -->
   <header class="topbar no-print">
     <div class="container topbar__inner">
@@ -43,6 +69,7 @@
         <div class="db-pill" id="dbStatusPill" role="status" aria-live="polite">
           Memeriksa database…
         </div>
+        <button type="button" class="btn btn--danger-soft btn--sm" id="btnAdminLogout">Keluar</button>
       </div>
     </div>
   </header>
@@ -556,7 +583,8 @@
   </footer>
 
   <div class="toast no-print" id="toastEl" role="status" aria-live="polite"></div>
+  </div>
 
-  <script src="/app.js?v=3"></script>
+  <script src="/app.js?v=10"></script>
 </body>
 </html>

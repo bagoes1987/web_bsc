@@ -6,6 +6,38 @@
 @import url("./base.css?v=9");
 
 /* ============================================================
+   ADMIN LOGIN GATE
+   ============================================================ */
+.login-gate {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-lg);
+  background: linear-gradient(135deg, var(--color-ocean-deep) 0%, var(--color-ocean) 100%);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-raised);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.login-card__head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-xs);
+}
+
+/* ============================================================
    TOP NAVIGATION BAR
    ============================================================ */
 .topbar {

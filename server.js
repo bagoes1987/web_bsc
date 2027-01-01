@@ -79,6 +79,18 @@ async function handleApi(req, res, urlObj) {
   const pathname = urlObj.pathname;
   const method = req.method;
 
+  if (pathname === '/api/auth' && method === 'POST') {
+    const body = await parseBody(req);
+    const username = String(body.username || '').trim().toLowerCase();
+    const password = String(body.password || '').trim();
+    const expectedUser = (process.env.ADMIN_USERNAME || 'admin').toLowerCase();
+    const expectedPass = process.env.ADMIN_PASSWORD || 'bscjuara';
+    if (username === expectedUser && password === expectedPass) {
+      return sendJSON(res, 200, { ok: true, user: { username: expectedUser, role: 'Pengurus BSC' } });
+    }
+    return sendJSON(res, 401, { ok: false, error: 'Username atau password salah.' });
+  }
+
   if (pathname === '/api/health' && method === 'GET') {
     const db = readDB();
     return sendJSON(res, 200, {

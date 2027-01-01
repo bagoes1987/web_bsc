@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/home.css?v=9">
+  <link rel="stylesheet" href="/home.css?v=10">
 </head>
 <body>
   <!-- TOP NAVIGATION -->
@@ -27,6 +27,7 @@
         <a href="#beranda" class="is-active">Beranda</a>
         <a href="#kelas">Kelas &amp; Biaya</a>
         <a href="#jadwal">Jadwal</a>
+        <a href="#video">Video</a>
         <a href="#galeri">Galeri</a>
         <a href="#pelatih">Pelatih</a>
       </nav>
@@ -44,6 +45,7 @@
       <a href="#beranda">Beranda</a>
       <a href="#kelas">Kelas &amp; Biaya</a>
       <a href="#jadwal">Jadwal &amp; Lokasi</a>
+      <a href="#video">Video TikTok &amp; IG</a>
       <a href="#galeri">Galeri Kegiatan</a>
       <a href="#pelatih">Tim Pelatih</a>
       <a href="#daftar">Daftar Latihan</a>
@@ -301,8 +303,90 @@
       </div>
     </section>
 
+    <!-- VIDEO LATIHAN & AKSI BSC (TIKTOK & INSTAGRAM REELS) -->
+    <section id="video" class="band band--tinted">
+      <div class="container">
+        <div class="section-center">
+          <h2 class="section-title">Video Latihan dan Aksi BSC</h2>
+          <div class="section-bar" aria-hidden="true"></div>
+          <p class="section-sub">Tonton langsung keseruan latihan, time trial, dan kejuaraan atlet Belitang Swimming Club.</p>
+        </div>
+
+        <div class="video-switch-wrap">
+          <div class="video-switch" role="tablist" aria-label="Sumber video sosial media">
+            <button type="button" class="video-tab" role="tab" id="tabTiktok" aria-selected="true" data-video-tab="tiktok">TikTok @bsc_disdikbud</button>
+            <button type="button" class="video-tab" role="tab" id="tabIg" aria-selected="false" data-video-tab="instagram">Reels Instagram BSC</button>
+          </div>
+        </div>
+
+        <div class="video-grid" id="gridTiktok">
+          <article class="video-card">
+            <div class="video-frame">
+              <iframe src="https://www.tiktok.com/embed/v2/7531764541617655045" title="Yuk Join Belitang Swimming Club di TikTok" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video-card__foot">
+              <strong>Yuk Join Belitang Swimming Club</strong>
+              <a href="https://www.tiktok.com/@bsc_disdikbud/video/7531764541617655045" target="_blank" rel="noopener noreferrer">Buka di TikTok</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame">
+              <iframe src="https://www.tiktok.com/embed/v2/7607712924089519367" title="Internal Time Trial Atlet BSC" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video-card__foot">
+              <strong>Internal Time Trial Atlet Muda BSC</strong>
+              <a href="https://www.tiktok.com/@bsc_disdikbud/video/7607712924089519367" target="_blank" rel="noopener noreferrer">Buka di TikTok</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame">
+              <iframe src="https://www.tiktok.com/embed/v2/7648179481747737863" title="Kontingen BSC Go to Lampung" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="video-card__foot">
+              <strong>Kontingen BSC Kejuaraan Lampung</strong>
+              <a href="https://www.tiktok.com/@bsc_disdikbud/video/7648179481747737863" target="_blank" rel="noopener noreferrer">Buka di TikTok</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="video-grid" id="gridInstagram" hidden>
+          <article class="video-card">
+            <div class="video-frame video-frame--ig">
+              <iframe src="https://www.instagram.com/reel/DfMI9JIxaFb/embed/" title="Event Fun Swimming Danu Tirta BSC" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <div class="video-card__foot">
+              <strong>Event Fun Swimming Danu Tirta</strong>
+              <a href="https://www.instagram.com/belitangswimmingclub_010122/reel/DfMI9JIxaFb/" target="_blank" rel="noopener noreferrer">Buka di Instagram</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame video-frame--ig">
+              <iframe src="https://www.instagram.com/reel/Dgur_z7SXhU/embed/" title="Latihan Konsisten Atlet BSC" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <div class="video-card__foot">
+              <strong>Latihan Konsisten Atlet BSC</strong>
+              <a href="https://www.instagram.com/belitangswimmingclub_010122/reel/Dgur_z7SXhU/" target="_blank" rel="noopener noreferrer">Buka di Instagram</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame video-frame--ig">
+              <iframe src="https://www.instagram.com/reel/DhXJ12vRw0-/embed/" title="Sesi Latihan Privat BSC" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <div class="video-card__foot">
+              <strong>Sesi Latihan Privat BSC</strong>
+              <a href="https://www.instagram.com/belitangswimmingclub_010122/reel/DhXJ12vRw0-/" target="_blank" rel="noopener noreferrer">Buka di Instagram</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- REAL BSC PHOTO GALLERY -->
-    <section id="galeri" class="band band--tinted">
+    <section id="galeri" class="band">
       <div class="container">
         <div class="section-center">
           <h2 class="section-title">Galeri Latihan dan Prestasi BSC</h2>
@@ -449,6 +533,6 @@
     </div>
   </footer>
 
-  <script src="/home.js?v=4"></script>
+  <script src="/home.js?v=10"></script>
 </body>
 </html>

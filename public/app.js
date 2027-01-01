@@ -862,12 +862,85 @@
     });
   }
 
+  // ============================================================
+  // AUTH GATE (Login / Logout)
+  // ============================================================
+  const AUTH_KEY = 'bsc_admin_auth_v1';
+
+  function isLoggedIn() {
+    try {
+      return sessionStorage.getItem(AUTH_KEY) === '1';
+    } catch {
+      return false;
+    }
+  }
+
+  function showAdminShell() {
+    const gate = $('adminLoginGate');
+    const shell = $('adminAppShell');
+    if (gate) gate.hidden = true;
+    if (shell) shell.hidden = false;
+    loadAllData().then(() => {
+      generateNewInvoiceNumber();
+      updatePreview();
+    });
+  }
+
+  function showLoginGate() {
+    const gate = $('adminLoginGate');
+    const shell = $('adminAppShell');
+    if (gate) gate.hidden = false;
+    if (shell) shell.hidden = true;
+  }
+
+  function bindAuth() {
+    const form = $('adminLoginForm');
+    const errEl = $('loginError');
+    const btn = $('loginSubmitBtn');
+    if (form) {
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        errEl.hidden = true;
+        btn.disabled = true;
+        try {
+          await apiRequest('/api/auth', {
+            method: 'POST',
+            body: JSON.stringify({
+              username: $('loginUsername').value.trim(),
+              password: $('loginPassword').value
+            })
+          });
+          sessionStorage.setItem(AUTH_KEY, '1');
+          $('loginPassword').value = '';
+          showAdminShell();
+          showToast('Berhasil masuk ke Portal Admin BSC!');
+        } catch (err) {
+          errEl.textContent = err.message || 'Login gagal.';
+          errEl.hidden = false;
+        } finally {
+          btn.disabled = false;
+        }
+      });
+    }
+
+    const logoutBtn = $('btnAdminLogout');
+    if (logoutBtn) {
+      logoutBtn.addEventListener('click', () => {
+        sessionStorage.removeItem(AUTH_KEY);
+        showLoginGate();
+        showToast('Anda telah keluar dari Portal Admin.');
+      });
+    }
+  }
+
   // INIT
   setDefaultDates();
   renderItemInputs();
   bindEvents();
-  loadAllData().then(() => {
-    generateNewInvoiceNumber();
-    updatePreview();
-  });
+  bindAuth();
+  if (isLoggedIn()) {
+    showAdminShell();
+  } else {
+    showLoginGate();
+  }
 })();

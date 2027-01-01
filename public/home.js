@@ -29,6 +29,23 @@
     });
   }
 
+  // Video showcase tab switcher (TikTok vs Instagram Reels)
+  const tabTiktok = document.getElementById('tabTiktok');
+  const tabIg = document.getElementById('tabIg');
+  const gridTiktok = document.getElementById('gridTiktok');
+  const gridIg = document.getElementById('gridInstagram');
+  if (tabTiktok && tabIg && gridTiktok && gridIg) {
+    function setVideoTab(mode) {
+      const isTk = mode === 'tiktok';
+      tabTiktok.setAttribute('aria-selected', isTk ? 'true' : 'false');
+      tabIg.setAttribute('aria-selected', isTk ? 'false' : 'true');
+      gridTiktok.hidden = !isTk;
+      gridIg.hidden = isTk;
+    }
+    tabTiktok.addEventListener('click', () => setVideoTab('tiktok'));
+    tabIg.addEventListener('click', () => setVideoTab('instagram'));
+  }
+
   // Clicking any class card pre-selects that exact BSC class in the form
   document.querySelectorAll('[data-select-paket]').forEach((link) => {
     link.addEventListener('click', () => {
