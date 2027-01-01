@@ -1,12 +1,12 @@
-/* Hallmark · shape: Aqua Elite Swimming Academy · genre: playful · theme: custom · job: join · idea: "Full-bleed sunlit pool photography with silky white mist scrim, deep marine navy authority, overlapping aqua icon-badged program cards, and direct Portal Admin integration for Belitang Swimming Club." · vibe: "sunlit aquatic marine navy crisp sky cyan"
- * paper: oklch(99.3% 0.004 228) · accent: oklch(57% 0.155 234) · display: Plus Jakarta Sans · body: Nunito · hero: full-bleed action swimmer photo with left white mist gradient and bottom translucent trust bar · nav: crisp white single-row bar with BSC crest, inline links, outlined Portal Admin pill, and deep navy primary CTA · footer: deep marine navy four-column footer with BSC crest and official transfer info · imagery: five cohesive custom-generated sunlit pool photographs and official BSC crest · signature: full-bleed atmospheric hero with overlapping aqua circular icon badges on top-bleed photo program cards
+/* Hallmark · shape: Aqua Elite Swimming Academy · genre: playful · theme: custom · job: join · idea: "Authentic Belitang Swimming Club academy website powered by real club athlete photography, marine navy and sky aqua hierarchy, mobile-first navigation, official class pricing, and direct Portal Admin integration." · vibe: "authentic sunlit aquatic marine navy sky cyan"
+ * paper: oklch(99.3% 0.004 228) · accent: oklch(52% 0.155 234) · display: Plus Jakarta Sans · body: Nunito · hero: full-bleed real BSC athlete photo with silky left mist gradient and responsive mobile card framing · nav: single-row sticky bar with mobile hamburger drawer and Portal Admin shortcut · footer: deep marine navy four-column footer with Instagram and TikTok links · imagery: real Belitang Swimming Club competition and training photographs plus official BSC crest · signature: real BSC medalist hero and five official class cards with overlapping aqua circular icon badges
  * axes: light/grotesk-clean/chromatic-aqua · posture: aquatic-editorial · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, replaced heavy boxed hero with full-bleed sunlit photography and kept only verified Belitang Swimming Club metrics and coaches */
-@import url("./tokens.css?v=3");
-@import url("./base.css?v=3");
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, swapped all dummy images for authentic BSC competition and training photography and added mobile drawer navigation */
+@import url("./tokens.css?v=4");
+@import url("./base.css?v=4");
 
 /* ============================================================
-   HEADER & NAVIGATION (Crisp white single-row Aqua Elite style)
+   HEADER & MOBILE-FIRST NAVIGATION
    ============================================================ */
 .site-nav {
   position: sticky;
@@ -21,9 +21,8 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-md);
-  min-height: 78px;
+  min-height: 74px;
   padding-block: var(--space-xs);
-  flex-wrap: wrap;
 }
 
 .site-brand {
@@ -35,8 +34,8 @@
 }
 
 .site-brand__logo {
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -45,8 +44,8 @@
   display: block;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: var(--text-lg);
-  line-height: 1.1;
+  font-size: var(--text-md);
+  line-height: 1.12;
   color: var(--color-ocean-deep);
   letter-spacing: var(--tracking-display);
 }
@@ -62,7 +61,6 @@
   display: flex;
   align-items: center;
   gap: var(--space-lg);
-  flex-wrap: wrap;
 }
 
 .site-links a {
@@ -70,6 +68,7 @@
   font-weight: 700;
   font-size: var(--text-sm);
   color: var(--color-ink-2);
+  white-space: nowrap;
   transition: color var(--dur-short) var(--ease-out);
 }
 
@@ -81,19 +80,54 @@
 .site-actions {
   display: flex;
   align-items: center;
+  gap: var(--space-xs);
+}
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  border: var(--rule-hair) solid var(--color-rule);
+  background: var(--color-surface);
+  color: var(--color-ocean-deep);
+  cursor: pointer;
+}
+
+.mobile-menu {
+  background: var(--color-surface);
+  border-top: var(--rule-hair) solid var(--color-rule);
+  padding: var(--space-md) var(--gutter);
+  display: flex;
+  flex-direction: column;
   gap: var(--space-sm);
-  flex-wrap: wrap;
+}
+
+.mobile-menu a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--color-ocean-deep);
+  border-bottom: var(--rule-hair) solid var(--color-paper-2);
+}
+
+.mobile-menu a:last-child {
+  border-bottom: 0;
 }
 
 /* ============================================================
-   BUTTONS (Deep Marine Navy primary + clean outlined secondary)
+   BUTTONS
    ============================================================ */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: var(--space-xs);
-  min-height: 46px;
+  min-height: 44px;
   padding: 0 var(--space-lg);
   border: var(--rule-hair) solid var(--color-ocean-deep);
   border-radius: var(--radius-sm);
@@ -145,23 +179,29 @@
   border-radius: var(--radius-pill);
 }
 
-.btn--aqua {
-  background: var(--color-ocean);
-  border-color: var(--color-ocean);
-  color: var(--color-accent-ink);
+.btn--sm {
+  min-height: 40px;
+  padding: 0 var(--space-md);
+  font-size: var(--text-xs);
 }
 
-.btn--aqua:hover {
-  background: var(--color-ocean-hover);
-  border-color: var(--color-ocean-hover);
+.btn--on-dark {
+  background: transparent;
+  color: var(--color-accent-ink);
+  border-color: var(--color-ocean-soft);
+}
+
+.btn--on-dark:hover {
+  background: var(--color-ocean);
+  border-color: var(--color-ocean);
 }
 
 /* ============================================================
-   FULL-BLEED ATMOSPHERIC HERO (Aqua Elite Signature)
+   HERO (Full-bleed desktop + crisp mobile framing)
    ============================================================ */
 .hero {
   position: relative;
-  min-height: 580px;
+  min-height: 560px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -175,7 +215,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 72% 35%;
+  object-position: 78% 28%;
   z-index: 0;
 }
 
@@ -186,9 +226,9 @@
   background: linear-gradient(
     90deg,
     var(--color-hero-mist) 0%,
-    var(--color-hero-mist) 34%,
-    var(--color-hero-mist-mid) 54%,
-    transparent 76%
+    var(--color-hero-mist) 38%,
+    var(--color-hero-mist-mid) 56%,
+    transparent 78%
   );
 }
 
@@ -200,7 +240,7 @@
 }
 
 .hero__copy {
-  max-width: 560px;
+  max-width: 540px;
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
@@ -222,7 +262,7 @@
 .hero__lede {
   font-size: var(--text-lead);
   color: var(--color-ink-2);
-  max-width: 44ch;
+  max-width: 42ch;
   font-weight: 600;
 }
 
@@ -233,7 +273,6 @@
   margin-top: var(--space-xs);
 }
 
-/* Integrated Translucent Trust Strip at Hero Bottom */
 .hero__trust {
   position: relative;
   z-index: 2;
@@ -251,33 +290,33 @@
 .trust-item {
   display: flex;
   align-items: center;
-  gap: var(--space-sm);
+  gap: var(--space-xs);
   font-size: var(--text-sm);
   font-weight: 700;
   color: var(--color-ocean-deep);
 }
 
 .trust-icon {
-  width: 24px;
-  height: 24px;
+  width: 22px;
+  height: 22px;
   color: var(--color-ocean);
   flex-shrink: 0;
 }
 
 /* ============================================================
-   SECTIONS & CENTERED HEADINGS WITH AQUA BAR
+   SECTIONS & HEADINGS
    ============================================================ */
 .band {
-  padding-block: var(--space-3xl);
+  padding-block: var(--space-2xl);
 }
 
-.band--compact {
-  padding-block: var(--space-xl);
+.band--tinted {
+  background: var(--color-paper-2);
 }
 
 .section-center {
   text-align: center;
-  max-width: 680px;
+  max-width: 660px;
   margin-inline: auto;
   margin-bottom: var(--space-xl);
   display: flex;
@@ -307,12 +346,12 @@
 }
 
 /* ============================================================
-   PROGRAMS GRID (Top-bleed photos + overlapping aqua icon badge)
+   5 OFFICIAL BSC CLASS CARDS
    ============================================================ */
 .programs-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-lg);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-md);
 }
 
 .prog-card {
@@ -336,8 +375,8 @@
   left: 50%;
   transform: translateX(-50%);
   z-index: 3;
-  width: 46px;
-  height: 46px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-pill);
   background: var(--color-ocean);
   color: var(--color-accent-ink);
@@ -358,10 +397,11 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 50% 22%;
 }
 
 .prog-card__body {
-  padding: var(--space-lg);
+  padding: var(--space-md);
   display: flex;
   flex-direction: column;
   gap: var(--space-xs);
@@ -369,7 +409,7 @@
 }
 
 .prog-card__title {
-  font-size: var(--text-lg);
+  font-size: var(--text-md);
   font-weight: 800;
   color: var(--color-ocean-deep);
 }
@@ -382,7 +422,7 @@
 }
 
 .prog-card__desc {
-  font-size: var(--text-sm);
+  font-size: var(--text-xs);
   color: var(--color-ink-2);
   flex: 1;
 }
@@ -391,7 +431,7 @@
   margin-top: var(--space-xs);
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: var(--text-sm);
+  font-size: var(--text-xs);
   color: var(--color-ocean);
   text-decoration: none;
   align-self: flex-start;
@@ -403,12 +443,12 @@
 }
 
 /* ============================================================
-   ABOUT SPLIT SECTION (Left underwater photo + right checklist)
+   ABOUT SPLIT SECTION (Real BSC Team Photo)
    ============================================================ */
 .about-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: var(--space-2xl);
+  gap: var(--space-xl);
   align-items: center;
 }
 
@@ -424,6 +464,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 50% 28%;
 }
 
 .about-copy {
@@ -459,7 +500,7 @@
 }
 
 /* ============================================================
-   ICE-BLUE CREDIBILITY METRICS BAR (Aqua Elite Signature)
+   ICE-BLUE CREDIBILITY METRICS BAR
    ============================================================ */
 .metrics-bar {
   background: var(--color-paper-2);
@@ -467,6 +508,7 @@
   padding: var(--space-xl) var(--space-lg);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-md);
 }
 
 .metric-col {
@@ -475,7 +517,7 @@
   align-items: center;
   text-align: center;
   gap: var(--space-xs);
-  padding-inline: var(--space-md);
+  padding-inline: var(--space-sm);
   border-left: var(--rule-hair) solid var(--color-rule);
 }
 
@@ -484,8 +526,8 @@
 }
 
 .metric-icon {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   color: var(--color-ocean);
 }
 
@@ -505,7 +547,31 @@
 }
 
 /* ============================================================
-   COACHES & PRICING SECTIONS
+   REAL BSC PHOTO GALLERY
+   ============================================================ */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.gallery-item {
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+
+/* ============================================================
+   COACHES ROSTER
    ============================================================ */
 .coaches-grid {
   display: grid;
@@ -524,14 +590,14 @@
 }
 
 .coach-avatar {
-  width: 48px;
-  height: 48px;
+  width: 46px;
+  height: 46px;
   border-radius: var(--radius-pill);
   background: var(--color-ocean-soft);
   color: var(--color-ocean-deep);
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: var(--text-md);
+  font-size: var(--text-sm);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -551,86 +617,8 @@
   color: var(--color-ink-2);
 }
 
-.price-switch-wrap {
-  display: flex;
-  justify-content: center;
-  margin-bottom: var(--space-xl);
-}
-
-.price-switch {
-  display: inline-flex;
-  gap: var(--space-2xs);
-  padding: var(--space-2xs);
-  background: var(--color-paper-2);
-  border-radius: var(--radius-pill);
-}
-
-.price-tab {
-  min-height: 40px;
-  padding: 0 var(--space-lg);
-  border: 0;
-  border-radius: var(--radius-pill);
-  background: transparent;
-  color: var(--color-ink-2);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: var(--text-sm);
-  cursor: pointer;
-  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
-}
-
-.price-tab[aria-selected="true"] {
-  background: var(--color-ocean-deep);
-  color: var(--color-accent-ink);
-}
-
-.pricing-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-lg);
-}
-
-.price-card {
-  background: var(--color-surface);
-  border-radius: var(--radius-card);
-  padding: var(--space-xl) var(--space-lg);
-  box-shadow: var(--shadow-card);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-md);
-}
-
-.price-card--featured {
-  border: 2px solid var(--color-ocean);
-}
-
-.price-card__title {
-  font-size: var(--text-lg);
-  color: var(--color-ocean-deep);
-}
-
-.price-card__price {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: var(--text-2xl);
-  color: var(--color-ocean);
-  font-variant-numeric: tabular-nums;
-}
-
-.price-card__list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-xs);
-  font-size: var(--text-sm);
-  color: var(--color-ink-2);
-  flex: 1;
-}
-
 /* ============================================================
-   PRE-FOOTER CONVERSION BANNER (Deep Navy + Swimmer Photo)
+   PRE-FOOTER CONVERSION BANNER + REGISTRATION FORM
    ============================================================ */
 .prefooter {
   position: relative;
@@ -646,7 +634,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 80% 40%;
+  object-position: 75% 40%;
   z-index: 0;
 }
 
@@ -657,8 +645,8 @@
   background: linear-gradient(
     90deg,
     var(--color-navy-scrim) 0%,
-    var(--color-navy-scrim) 48%,
-    var(--color-navy-scrim-mid) 74%,
+    var(--color-navy-scrim) 52%,
+    var(--color-navy-scrim-mid) 78%,
     transparent 100%
   );
 }
@@ -684,6 +672,34 @@
   font-size: var(--text-md);
   max-width: 44ch;
   margin-bottom: var(--space-md);
+}
+
+.social-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-height: 42px;
+  padding: 0 var(--space-md);
+  border-radius: var(--radius-pill);
+  border: var(--rule-hair) solid var(--color-footer-border);
+  background: var(--color-navy-footer);
+  color: var(--color-accent-ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+
+.social-link:hover {
+  background: var(--color-ocean);
+  border-color: var(--color-ocean);
 }
 
 .reg-card {
@@ -740,7 +756,7 @@
 }
 
 /* ============================================================
-   DEEP MARINE NAVY FOOTER (Aqua Elite 4-column structure)
+   DEEP MARINE NAVY FOOTER
    ============================================================ */
 .site-footer {
   background: var(--color-navy-footer);
@@ -795,21 +811,91 @@
 }
 
 /* ============================================================
-   RESPONSIVE
+   RESPONSIVE — TABLET & MOBILE (HP 360px - 430px PERFECT)
    ============================================================ */
-@media (max-width: 68rem) {
-  .programs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .about-grid, .prefooter__grid { grid-template-columns: minmax(0, 1fr); }
-  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .trust-grid, .metrics-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
-  .metric-col { border-left: 0; }
+@media (max-width: 72rem) {
+  .programs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-@media (max-width: 44rem) {
-  .programs-grid, .pricing-grid, .coaches-grid, .reg-row, .footer-grid, .trust-grid, .metrics-bar {
+@media (max-width: 58rem) {
+  .site-links,
+  .site-actions .hide-mobile {
+    display: none;
+  }
+  .nav-toggle {
+    display: inline-flex;
+  }
+  .about-grid,
+  .prefooter__grid {
     grid-template-columns: minmax(0, 1fr);
   }
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .trust-grid,
+  .metrics-bar,
+  .programs-grid,
+  .gallery-grid,
+  .coaches-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .metric-col {
+    border-left: 0;
+  }
+}
+
+@media (max-width: 40rem) {
+  .site-nav__inner {
+    min-height: 64px;
+    gap: var(--space-xs);
+  }
+  .site-brand__logo {
+    width: 38px;
+    height: 38px;
+  }
+  .site-brand__name {
+    font-size: var(--text-sm);
+  }
+  .site-brand__sub {
+    display: none;
+  }
+
+  /* Crisp Mobile Hero: Photo on top, copy below cleanly without text over face */
+  .hero {
+    min-height: auto;
+  }
+  .hero__bg {
+    position: relative;
+    height: 290px;
+    object-position: 50% 22%;
+  }
   .hero__scrim {
-    background: linear-gradient(180deg, var(--color-hero-mist) 0%, var(--color-hero-mist-mid) 65%, transparent 100%);
+    display: none;
+  }
+  .hero__content {
+    padding-top: var(--space-lg);
+    padding-bottom: var(--space-lg);
+    background: var(--color-surface);
+  }
+  .hero__actions .btn {
+    flex: 1;
+  }
+
+  .programs-grid,
+  .gallery-grid,
+  .coaches-grid,
+  .reg-row,
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .trust-grid,
+  .metrics-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .band {
+    padding-block: var(--space-xl);
+  }
+  .prefooter__scrim {
+    background: var(--color-navy-scrim);
   }
 }

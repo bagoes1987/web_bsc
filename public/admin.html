@@ -210,12 +210,11 @@
           <div class="form-section">
             <h3 class="form-section__title">Paket Les Renang</h3>
             <div class="preset-grid">
-              <button type="button" class="preset-btn" data-preset="Paket Privat (1 Pertemuan)|50000|1">Privat 1x (50rb)</button>
-              <button type="button" class="preset-btn" data-preset="Paket Privat (10 Pertemuan)|400000|10">Privat 10x (400rb)</button>
-              <button type="button" class="preset-btn" data-preset="Les Pemula (12 Pertemuan)|250000|12">Pemula 12x (250rb)</button>
-              <button type="button" class="preset-btn" data-preset="Paket 8x Pertemuan|200000|8">Paket 8x (200rb)</button>
-              <button type="button" class="preset-btn" data-preset="Kelas Fun (1 Pertemuan)|25000|1">Kelas Fun (25rb)</button>
-              <button type="button" class="preset-btn" data-preset="Kelas Champion (1 Pertemuan)|30000|1">Kelas Champion (30rb)</button>
+              <button type="button" class="preset-btn" data-preset="Kelas Basic|250000|12">Basic (250rb)</button>
+              <button type="button" class="preset-btn" data-preset="Kelas Pemula|250000|12">Pemula (250rb)</button>
+              <button type="button" class="preset-btn" data-preset="Prestasi Fun (1 Pertemuan)|25000|1">Prestasi Fun (25rb)</button>
+              <button type="button" class="preset-btn" data-preset="Prestasi Champion (1 Pertemuan)|30000|1">Prestasi Champion (30rb)</button>
+              <button type="button" class="preset-btn" data-preset="Kelas Private (1 Pertemuan)|50000|1">Private (50rb)</button>
             </div>
 
             <div id="itemsContainer" class="form-section" style="padding-bottom:0;margin-bottom:0;border-bottom:0;"></div>
@@ -443,9 +442,12 @@
             <input class="input" id="studentSearch" type="search" placeholder="Cari nama siswa…" style="width:220px;">
             <select class="select" id="studentFilterClass" style="width:170px;">
               <option value="Semua">Semua Kelas</option>
+              <option value="Basic">Basic</option>
+              <option value="Pemula">Pemula</option>
               <option value="Reguler">Reguler</option>
-              <option value="Fun">Fun</option>
-              <option value="Prestasi">Prestasi</option>
+              <option value="Fun">Prestasi Fun</option>
+              <option value="Prestasi">Prestasi Champion</option>
+              <option value="Private">Private</option>
               <option value="Habis">Sisa 0 / Minus</option>
             </select>
             <button type="button" class="btn btn--sm" id="btnOpenAddStudent">Tambah Siswa</button>
@@ -514,9 +516,12 @@
           <div class="field">
             <label class="field__label" for="stuKelas">Kelas</label>
             <select class="select" id="stuKelas">
+              <option value="Basic">Basic</option>
+              <option value="Pemula">Pemula</option>
               <option value="Reguler">Reguler</option>
-              <option value="Fun">Fun</option>
-              <option value="Prestasi">Prestasi</option>
+              <option value="Fun">Prestasi Fun</option>
+              <option value="Prestasi">Prestasi Champion</option>
+              <option value="Private">Private</option>
             </select>
           </div>
           <div class="field">

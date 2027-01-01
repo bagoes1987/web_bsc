@@ -12,35 +12,29 @@
     })
     .catch(() => {});
 
-  // Pricing tab switcher
-  const tabPaket = document.getElementById('tabPaket');
-  const tabHarian = document.getElementById('tabHarian');
-  const gridPaket = document.getElementById('gridPaket');
-  const gridHarian = document.getElementById('gridHarian');
-
-  function setPriceTab(mode) {
-    const isPaket = mode === 'paket';
-    tabPaket.setAttribute('aria-selected', isPaket ? 'true' : 'false');
-    tabHarian.setAttribute('aria-selected', isPaket ? 'false' : 'true');
-    gridPaket.hidden = !isPaket;
-    gridHarian.hidden = isPaket;
+  // Mobile hamburger menu toggle
+  const navBtn = document.getElementById('navToggleBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  if (navBtn && mobileMenu) {
+    navBtn.addEventListener('click', () => {
+      const open = mobileMenu.hidden;
+      mobileMenu.hidden = !open;
+      navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.hidden = true;
+        navBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
   }
 
-  tabPaket.addEventListener('click', () => setPriceTab('paket'));
-  tabHarian.addEventListener('click', () => setPriceTab('harian'));
-
-  // Clicking any "Pilih Paket" pre-fills the registration dropdown
+  // Clicking any class card pre-selects that exact BSC class in the form
   document.querySelectorAll('[data-select-paket]').forEach((link) => {
     link.addEventListener('click', () => {
       const val = link.dataset.selectPaket;
       const sel = document.getElementById('regPaket');
       if (sel) sel.value = val;
-      const kelas = document.getElementById('regKelas');
-      if (kelas) {
-        if (val.includes('Fun')) kelas.value = 'Fun';
-        else if (val.includes('Privat') || val.includes('Champion')) kelas.value = 'Prestasi';
-        else kelas.value = 'Reguler';
-      }
     });
   });
 
@@ -54,7 +48,6 @@
     const nama = document.getElementById('regNama').value.trim();
     const wali = document.getElementById('regWali').value.trim();
     const no_wa = document.getElementById('regWa').value.trim();
-    const kelas = document.getElementById('regKelas').value;
     const paket = document.getElementById('regPaket').value;
 
     if (!nama || !wali || !no_wa) {
@@ -62,6 +55,14 @@
       statusEl.className = 'reg-status reg-status--err';
       return;
     }
+
+    const kelasMap = {
+      Basic: 'Basic',
+      Pemula: 'Pemula',
+      'Prestasi Fun': 'Fun',
+      'Prestasi Champion': 'Prestasi',
+      Private: 'Private'
+    };
 
     submitBtn.disabled = true;
     statusEl.textContent = 'Menyimpan pendaftaran ke database…';
@@ -75,7 +76,7 @@
           nama,
           wali,
           no_wa,
-          kelas,
+          kelas: kelasMap[paket] || 'Basic',
           sisa_pertemuan: 0,
           catatan: `Daftar web: ${paket}`
         })
@@ -84,7 +85,7 @@
       if (!res.ok || json.ok === false) {
         throw new Error(json.error || 'Gagal menyimpan');
       }
-      statusEl.textContent = `Pendaftaran ${nama} berhasil tersimpan di Portal Admin. Pengurus akan menghubungi via WhatsApp.`;
+      statusEl.textContent = `Pendaftaran ${nama} (${paket}) tersimpan di Portal Admin. Pengurus akan menghubungi via WhatsApp.`;
       statusEl.className = 'reg-status';
       form.reset();
     } catch (err) {

@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Belitang Swimming Club: Akademi Renang Anak, Pemula, dan Prestasi</title>
-  <meta name="description" content="Belitang Swimming Club menghadirkan pelatihan renang aman dan terarah untuk pemula, kelas fun, privat, dan prestasi di Belitang.">
+  <meta name="description" content="Belitang Swimming Club menghadirkan kelas renang Basic, Pemula, Prestasi Fun, Prestasi Champion, dan Private di Belitang.">
   <link rel="icon" type="image/png" href="/assets/logo-bsc.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/home.css?v=3">
+  <link rel="stylesheet" href="/home.css?v=4">
 </head>
 <body>
   <!-- TOP NAVIGATION -->
   <header class="site-nav">
     <div class="container site-nav__inner">
       <a class="site-brand" href="#beranda">
-        <img class="site-brand__logo" src="/assets/logo-bsc.png" alt="Logo Belitang Swimming Club" width="48" height="48">
+        <img class="site-brand__logo" src="/assets/logo-bsc.png" alt="Logo Belitang Swimming Club" width="44" height="44">
         <span>
           <span class="site-brand__name">Belitang Swimming Club</span>
           <span class="site-brand__sub">Akademi Renang Belitang</span>
@@ -25,23 +25,36 @@
 
       <nav class="site-links" aria-label="Navigasi utama">
         <a href="#beranda" class="is-active">Beranda</a>
-        <a href="#program">Program</a>
+        <a href="#kelas">Kelas &amp; Biaya</a>
         <a href="#tentang">Tentang</a>
+        <a href="#galeri">Galeri</a>
         <a href="#pelatih">Pelatih</a>
-        <a href="#harga">Biaya</a>
       </nav>
 
       <div class="site-actions">
-        <a href="/admin" class="btn btn--outline btn--pill">Portal Admin</a>
-        <a href="#daftar" class="btn">Daftar Latihan</a>
+        <a href="/admin" class="btn btn--outline btn--pill btn--sm">Portal Admin</a>
+        <a href="#daftar" class="btn btn--sm hide-mobile">Daftar Latihan</a>
+        <button type="button" class="nav-toggle" id="navToggleBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Buka menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
       </div>
     </div>
+
+    <nav id="mobileMenu" class="mobile-menu" aria-label="Menu ponsel" hidden>
+      <a href="#beranda">Beranda</a>
+      <a href="#kelas">Kelas &amp; Biaya</a>
+      <a href="#tentang">Tentang BSC</a>
+      <a href="#galeri">Galeri Kegiatan</a>
+      <a href="#pelatih">Tim Pelatih</a>
+      <a href="#daftar">Daftar Latihan</a>
+      <a href="/admin">Masuk Portal Admin</a>
+    </nav>
   </header>
 
   <main id="beranda">
-    <!-- FULL-BLEED ATMOSPHERIC HERO -->
+    <!-- FULL-BLEED HERO WITH REAL BSC ATHLETE PHOTO -->
     <section class="hero" aria-labelledby="heroHeading">
-      <img class="hero__bg" src="/assets/hero-swimmer.jpg" alt="Perenang muda Belitang Swimming Club berlatih di kolam jernih" width="1600" height="900" fetchpriority="high">
+      <img class="hero__bg" src="/assets/bsc/bsc-24.jpg" alt="Atlet muda Belitang Swimming Club meraih medali di kolam renang" width="1050" height="1400" fetchpriority="high">
       <div class="hero__scrim" aria-hidden="true"></div>
 
       <div class="container hero__content">
@@ -49,12 +62,12 @@
           <h1 id="heroHeading" class="hero__title">
             Latih Teknik.
             Bangun Percaya Diri.
-            <span class="hero__title-accent">Cintai Air.</span>
+            <span class="hero__title-accent">Raih Prestasi.</span>
           </h1>
-          <p class="hero__lede">Les renang terstruktur untuk anak, pemula, dan atlet muda di Belitang.</p>
+          <p class="hero__lede">Les renang terarah di Belitang dari kelas Basic hingga Prestasi Champion.</p>
           <div class="hero__actions">
             <a href="#daftar" class="btn">Daftar Latihan</a>
-            <a href="#program" class="btn btn--outline">Lihat Program</a>
+            <a href="#kelas" class="btn btn--outline">Lihat Kelas</a>
           </div>
         </div>
       </div>
@@ -75,100 +88,115 @@
           </div>
           <div class="trust-item">
             <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15 9 22 9.5 16.5 14 18.2 21 12 17.3 5.8 21 7.5 14 2 9.5 9 9 12 2"/></svg>
-            <span>Pemula Hingga Prestasi</span>
+            <span>Berprestasi di Kejuaraan</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PROGRAMS GRID (4 Top-Bleed Photo Cards with Overlapping Aqua Icon Badges) -->
-    <section id="program" class="band">
+    <!-- 5 OFFICIAL BSC CLASSES WITH REAL PHOTOS -->
+    <section id="kelas" class="band">
       <div class="container">
         <div class="section-center">
-          <h2 class="section-title">Temukan Kelas yang Tepat</h2>
+          <h2 class="section-title">Kelas dan Biaya Resmi BSC</h2>
           <div class="section-bar" aria-hidden="true"></div>
-          <p class="section-sub">Empat jalur latihan yang disesuaikan dengan usia, keberanian air, dan target anak.</p>
+          <p class="section-sub">Lima jalur latihan resmi sesuai kemampuan dan target anak.</p>
         </div>
 
         <div class="programs-grid">
           <article class="prog-card">
             <span class="prog-card__badge" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
             </span>
             <figure class="prog-card__media">
-              <img src="/assets/prog-pemula.jpg" alt="Pelatih membimbing siswa pemula di kolam renang" width="800" height="600" loading="lazy">
+              <img src="/assets/bsc/bsc-05.jpg" alt="Siswa kelas Basic Belitang Swimming Club di kolam anak" width="1050" height="1400" loading="lazy">
             </figure>
             <div class="prog-card__body">
-              <h3 class="prog-card__title">Les Pemula</h3>
-              <span class="prog-card__meta">Rp 250.000 / 12 pertemuan</span>
-              <p class="prog-card__desc">Pengenalan air, teknik napas, luncur, dan dasar gaya bebas serta dada.</p>
-              <a href="#daftar" class="prog-card__link" data-select-paket="Les Pemula (12 Pertemuan)">Pilih kelas ini</a>
+              <h3 class="prog-card__title">Kelas Basic</h3>
+              <span class="prog-card__meta">Rp 250.000</span>
+              <p class="prog-card__desc">Pengenalan air, keberanian, pernapasan, dan gerak luncur dasar.</p>
+              <a href="#daftar" class="prog-card__link" data-select-paket="Basic">Daftar Kelas Basic</a>
             </div>
           </article>
 
           <article class="prog-card">
             <span class="prog-card__badge" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg>
             </span>
             <figure class="prog-card__media">
-              <img src="/assets/prog-fun.jpg" alt="Anak-anak berlatih ceria menggunakan papan seluncur renang" width="800" height="600" loading="lazy">
+              <img src="/assets/bsc/bsc-03.jpg" alt="Siswa kelas Pemula Belitang Swimming Club" width="1050" height="1400" loading="lazy">
             </figure>
             <div class="prog-card__body">
-              <h3 class="prog-card__title">Kelas Fun</h3>
-              <span class="prog-card__meta">Rp 25.000 / pertemuan</span>
-              <p class="prog-card__desc">Latihan menyenangkan per kedatangan untuk membangun keberanian anak.</p>
-              <a href="#daftar" class="prog-card__link" data-select-paket="Kelas Fun (1 Pertemuan)">Pilih kelas ini</a>
+              <h3 class="prog-card__title">Kelas Pemula</h3>
+              <span class="prog-card__meta">Rp 250.000</span>
+              <p class="prog-card__desc">Pembentukan teknik gaya bebas dan gaya dada secara bertahap.</p>
+              <a href="#daftar" class="prog-card__link" data-select-paket="Pemula">Daftar Kelas Pemula</a>
             </div>
           </article>
 
           <article class="prog-card">
             <span class="prog-card__badge" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15 9 22 9.5 16.5 14 18.2 21 12 17.3 5.8 21 7.5 14 2 9.5 9 9 12 2"/></svg>
             </span>
             <figure class="prog-card__media">
-              <img src="/assets/about-underwater.jpg" alt="Siswa meluncur tenang di bawah permukaan air jernih" width="800" height="600" loading="lazy">
+              <img src="/assets/bsc/bsc-21.jpg" alt="Pelatih dan siswa Prestasi Fun Belitang Swimming Club" width="1050" height="1400" loading="lazy">
             </figure>
             <div class="prog-card__body">
-              <h3 class="prog-card__title">Kelas Privat</h3>
-              <span class="prog-card__meta">Rp 400.000 / 10 pertemuan</span>
-              <p class="prog-card__desc">Pendampingan fokus oleh pelatih dengan jadwal lebih fleksibel.</p>
-              <a href="#daftar" class="prog-card__link" data-select-paket="Paket Privat (10 Pertemuan)">Pilih kelas ini</a>
+              <h3 class="prog-card__title">Prestasi Fun</h3>
+              <span class="prog-card__meta">Rp 25.000 / 1 pertemuan</span>
+              <p class="prog-card__desc">Latihan prestasi ceria per pertemuan untuk pematangan gaya.</p>
+              <a href="#daftar" class="prog-card__link" data-select-paket="Prestasi Fun">Daftar Prestasi Fun</a>
             </div>
           </article>
 
           <article class="prog-card">
             <span class="prog-card__badge" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/><path d="M12 15v7M8 22h8"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/><path d="M12 15v7M8 22h8"/></svg>
             </span>
             <figure class="prog-card__media">
-              <img src="/assets/prog-prestasi.jpg" alt="Perenang muda melatih teknik gaya bebas cepat di lintasan" width="800" height="600" loading="lazy">
+              <img src="/assets/bsc/bsc-27.jpg" alt="Atlet Prestasi Champion BSC memegang medali kejuaraan" width="1050" height="1400" loading="lazy">
             </figure>
             <div class="prog-card__body">
-              <h3 class="prog-card__title">Kelas Prestasi</h3>
-              <span class="prog-card__meta">Rp 30.000 / pertemuan</span>
-              <p class="prog-card__desc">Pemantapan teknik empat gaya, daya tahan, dan persiapan lomba.</p>
-              <a href="#daftar" class="prog-card__link" data-select-paket="Kelas Champion (1 Pertemuan)">Pilih kelas ini</a>
+              <h3 class="prog-card__title">Prestasi Champion</h3>
+              <span class="prog-card__meta">Rp 30.000 / 1 pertemuan</span>
+              <p class="prog-card__desc">Pembinaan intensif daya tahan, kecepatan, dan persiapan lomba.</p>
+              <a href="#daftar" class="prog-card__link" data-select-paket="Prestasi Champion">Daftar Champion</a>
+            </div>
+          </article>
+
+          <article class="prog-card">
+            <span class="prog-card__badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/></svg>
+            </span>
+            <figure class="prog-card__media">
+              <img src="/assets/bsc/bsc-20.jpg" alt="Sesi pendampingan pelatih kelas Private BSC" width="1050" height="1400" loading="lazy">
+            </figure>
+            <div class="prog-card__body">
+              <h3 class="prog-card__title">Kelas Private</h3>
+              <span class="prog-card__meta">Rp 50.000 / 1 pertemuan</span>
+              <p class="prog-card__desc">Pendampingan khusus 1-on-1 dengan fokus perbaikan teknik.</p>
+              <a href="#daftar" class="prog-card__link" data-select-paket="Private">Daftar Kelas Private</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT SPLIT SECTION -->
-    <section id="tentang" class="band band--compact">
+    <!-- ABOUT SPLIT SECTION WITH REAL BSC TEAM PHOTO -->
+    <section id="tentang" class="band band--tinted">
       <div class="container about-grid">
         <figure class="about-photo">
-          <img src="/assets/about-underwater.jpg" alt="Anak berenang percaya diri di kolam jernih" width="800" height="600" loading="lazy">
+          <img src="/assets/bsc/bsc-07.jpg" alt="Tim atlet dan pelatih Belitang Swimming Club di kejuaraan renang" width="1050" height="1400" loading="lazy">
         </figure>
 
         <div class="about-copy">
           <h2 class="section-title">Lebih dari Sekadar Les Renang</h2>
           <div class="section-bar" aria-hidden="true"></div>
-          <p class="section-sub">Belitang Swimming Club mendampingi anak dari pengenalan air hingga teknik renang benar.</p>
+          <p class="section-sub">Belitang Swimming Club membina perenang muda dari tahap dasar hingga siap tampil di kejuaraan daerah dan nasional.</p>
           <ul class="check-list">
             <li>
               <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Pelatih sabar dan berpengalaman membimbing anak usia dini</span>
+              <span>Pelatih sabar mendampingi anak sejak tahap pengenalan air</span>
             </li>
             <li>
               <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -176,11 +204,11 @@
             </li>
             <li>
               <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Invoice pembayaran transparan langsung ke WhatsApp wali</span>
+              <span>Invoice resmi klub dikirim langsung ke WhatsApp wali murid</span>
             </li>
             <li>
               <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Pembinaan berjenjang dari kelas pemula hingga atlet daerah</span>
+              <span>Aktif berkompetisi di Piala Kemenpora dan kejuaraan renang</span>
             </li>
           </ul>
           <div class="hero__actions">
@@ -190,8 +218,8 @@
       </div>
     </section>
 
-    <!-- ICE-BLUE CREDIBILITY METRICS BAR (Real BSC Data) -->
-    <section class="band band--compact" aria-label="Ringkasan klub">
+    <!-- ICE-BLUE CREDIBILITY METRICS BAR -->
+    <section class="band" aria-label="Ringkasan klub">
       <div class="container">
         <div class="metrics-bar">
           <div class="metric-col">
@@ -206,20 +234,40 @@
           </div>
           <div class="metric-col">
             <svg class="metric-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg>
-            <strong class="metric-num">6</strong>
-            <span class="metric-label">Pilihan Paket Resmi</span>
+            <strong class="metric-num">5</strong>
+            <span class="metric-label">Program Kelas Resmi</span>
           </div>
           <div class="metric-col">
             <svg class="metric-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/><path d="M12 15v7M8 22h8"/></svg>
-            <strong class="metric-num">3</strong>
-            <span class="metric-label">Jalur Pembinaan</span>
+            <strong class="metric-num">27</strong>
+            <span class="metric-label">Dokumentasi Prestasi</span>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- REAL BSC PHOTO GALLERY -->
+    <section id="galeri" class="band band--tinted">
+      <div class="container">
+        <div class="section-center">
+          <h2 class="section-title">Galeri Latihan dan Prestasi BSC</h2>
+          <div class="section-bar" aria-hidden="true"></div>
+          <p class="section-sub">Dokumentasi asli atlet dan pelatih Belitang Swimming Club.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item"><img src="/assets/bsc/bsc-02.jpg" alt="Atlet Belitang Swimming Club menunjukkan medali emas" width="1050" height="1400" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="/assets/bsc/bsc-10.jpg" alt="Kontingen Belitang Swimming Club di Piala Kemenpora RI" width="1050" height="1400" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="/assets/bsc/bsc-13.jpg" alt="Tim pelatih Belitang Swimming Club" width="1050" height="1400" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="/assets/bsc/bsc-04.jpg" alt="Perenang muda BSC dengan medali kejuaraan" width="1050" height="1400" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="/assets/bsc/bsc-22.jpg" alt="Kebersamaan atlet dan pelatih BSC di tepi kolam" width="1050" height="1400" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="/assets/bsc/bsc-25.jpg" alt="Perenang BSC berpose bangga dengan medali" width="1050" height="1400" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
     <!-- COACHES -->
-    <section id="pelatih" class="band band--compact">
+    <section id="pelatih" class="band">
       <div class="container">
         <div class="section-center">
           <h2 class="section-title">Tim Pelatih Belitang Swimming Club</h2>
@@ -227,110 +275,41 @@
         </div>
 
         <div class="coaches-grid">
-          <div class="coach-card"><span class="coach-avatar">CS</span><div><span class="coach-name">Coach Satria</span><span class="coach-role">Teknik &amp; Prestasi</span></div></div>
-          <div class="coach-card"><span class="coach-avatar">CH</span><div><span class="coach-name">Coach Hermawan</span><span class="coach-role">Reguler &amp; Pemula</span></div></div>
-          <div class="coach-card"><span class="coach-avatar">CA</span><div><span class="coach-name">Coach Ali</span><span class="coach-role">Reguler &amp; Privat</span></div></div>
-          <div class="coach-card"><span class="coach-avatar">AY</span><div><span class="coach-name">Coach Ayu</span><span class="coach-role">Anak &amp; Kelas Fun</span></div></div>
-          <div class="coach-card"><span class="coach-avatar">CD</span><div><span class="coach-name">Coach Dini</span><span class="coach-role">Pengenalan Air</span></div></div>
-          <div class="coach-card"><span class="coach-avatar">CF</span><div><span class="coach-name">Coach Frischa</span><span class="coach-role">Kelas Fun &amp; Pemula</span></div></div>
-          <div class="coach-card"><span class="coach-avatar">HG</span><div><span class="coach-name">Coach Hengki</span><span class="coach-role">Reguler &amp; Teknik</span></div></div>
-          <div class="coach-card"><span class="coach-avatar">CN</span><div><span class="coach-name">Coach Nindi</span><span class="coach-role">Pemula &amp; Anak</span></div></div>
-          <div class="coach-card"><span class="coach-avatar">CP</span><div><span class="coach-name">Coach Putra</span><span class="coach-role">Privat &amp; Prestasi</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PRICING PACKAGES -->
-    <section id="harga" class="band">
-      <div class="container">
-        <div class="section-center">
-          <h2 class="section-title">Paket Latihan dan Biaya Resmi</h2>
-          <div class="section-bar" aria-hidden="true"></div>
-        </div>
-
-        <div class="price-switch-wrap">
-          <div class="price-switch" role="tablist" aria-label="Kategori paket">
-            <button type="button" class="price-tab" role="tab" id="tabPaket" aria-selected="true" data-price-tab="paket">Paket Pertemuan</button>
-            <button type="button" class="price-tab" role="tab" id="tabHarian" aria-selected="false" data-price-tab="harian">Per Pertemuan</button>
-          </div>
-        </div>
-
-        <div class="pricing-grid" id="gridPaket">
-          <article class="price-card">
-            <h3 class="price-card__title">Paket 8x Pertemuan</h3>
-            <div class="price-card__price">Rp 200.000</div>
-            <ul class="price-card__list">
-              <li>Kuota 8 kali latihan terjadwal</li>
-              <li>Absensi dan sisa pertemuan tercatat</li>
-            </ul>
-            <a href="#daftar" class="btn btn--outline" data-select-paket="Paket 8x Pertemuan">Daftar Paket 8x</a>
-          </article>
-
-          <article class="price-card price-card--featured">
-            <h3 class="price-card__title">Les Pemula (12 Pertemuan)</h3>
-            <div class="price-card__price">Rp 250.000</div>
-            <ul class="price-card__list">
-              <li>Kuota 12 kali latihan terstruktur</li>
-              <li>Pilihan utama siswa baru BSC</li>
-            </ul>
-            <a href="#daftar" class="btn" data-select-paket="Les Pemula (12 Pertemuan)">Daftar Les Pemula</a>
-          </article>
-
-          <article class="price-card">
-            <h3 class="price-card__title">Paket Privat (10 Pertemuan)</h3>
-            <div class="price-card__price">Rp 400.000</div>
-            <ul class="price-card__list">
-              <li>Pendampingan fokus oleh pelatih</li>
-              <li>Jadwal latihan lebih fleksibel</li>
-            </ul>
-            <a href="#daftar" class="btn btn--outline" data-select-paket="Paket Privat (10 Pertemuan)">Daftar Paket Privat</a>
-          </article>
-        </div>
-
-        <div class="pricing-grid" id="gridHarian" hidden>
-          <article class="price-card">
-            <h3 class="price-card__title">Kelas Fun (1 Pertemuan)</h3>
-            <div class="price-card__price">Rp 25.000</div>
-            <ul class="price-card__list">
-              <li>Bayar langsung per kedatangan</li>
-              <li>Cocok untuk pengenalan awal</li>
-            </ul>
-            <a href="#daftar" class="btn btn--outline" data-select-paket="Kelas Fun (1 Pertemuan)">Daftar Kelas Fun</a>
-          </article>
-
-          <article class="price-card price-card--featured">
-            <h3 class="price-card__title">Kelas Champion (1 Pertemuan)</h3>
-            <div class="price-card__price">Rp 30.000</div>
-            <ul class="price-card__list">
-              <li>Pembinaan teknik lanjutan &amp; lomba</li>
-              <li>Evaluasi langsung dari pelatih</li>
-            </ul>
-            <a href="#daftar" class="btn" data-select-paket="Kelas Champion (1 Pertemuan)">Daftar Champion</a>
-          </article>
-
-          <article class="price-card">
-            <h3 class="price-card__title">Paket Privat (1 Pertemuan)</h3>
-            <div class="price-card__price">Rp 50.000</div>
-            <ul class="price-card__list">
-              <li>Sesi tunggal privat bersama pelatih</li>
-              <li>Fokus perbaikan teknik gerak</li>
-            </ul>
-            <a href="#daftar" class="btn btn--outline" data-select-paket="Paket Privat (1 Pertemuan)">Daftar Privat 1x</a>
-          </article>
+          <div class="coach-card"><span class="coach-avatar">CS</span><div><span class="coach-name">Coach Satria</span><span class="coach-role">Prestasi Champion</span></div></div>
+          <div class="coach-card"><span class="coach-avatar">CH</span><div><span class="coach-name">Coach Hermawan</span><span class="coach-role">Basic &amp; Pemula</span></div></div>
+          <div class="coach-card"><span class="coach-avatar">CA</span><div><span class="coach-name">Coach Ali</span><span class="coach-role">Pemula &amp; Private</span></div></div>
+          <div class="coach-card"><span class="coach-avatar">AY</span><div><span class="coach-name">Coach Ayu</span><span class="coach-role">Basic &amp; Prestasi Fun</span></div></div>
+          <div class="coach-card"><span class="coach-avatar">CD</span><div><span class="coach-name">Coach Dini</span><span class="coach-role">Basic &amp; Anak</span></div></div>
+          <div class="coach-card"><span class="coach-avatar">CF</span><div><span class="coach-name">Coach Frischa</span><span class="coach-role">Prestasi Fun</span></div></div>
+          <div class="coach-card"><span class="coach-avatar">HG</span><div><span class="coach-name">Coach Hengki</span><span class="coach-role">Pemula &amp; Teknik</span></div></div>
+          <div class="coach-card"><span class="coach-avatar">CN</span><div><span class="coach-name">Coach Nindi</span><span class="coach-role">Basic &amp; Pemula</span></div></div>
+          <div class="coach-card"><span class="coach-avatar">CP</span><div><span class="coach-name">Coach Putra</span><span class="coach-role">Private &amp; Prestasi</span></div></div>
         </div>
       </div>
     </section>
 
     <!-- PRE-FOOTER DARK NAVY CONVERSION BANNER -->
     <section id="daftar" class="prefooter" aria-labelledby="ctaHeading">
-      <img class="prefooter__bg" src="/assets/prog-fun.jpg" alt="Anak-anak tersenyum saat latihan renang" width="1200" height="800" loading="lazy">
+      <img class="prefooter__bg" src="/assets/bsc/bsc-16.jpg" alt="Koleksi medali kejuaraan Belitang Swimming Club" width="1050" height="1400" loading="lazy">
       <div class="prefooter__scrim" aria-hidden="true"></div>
 
       <div class="container prefooter__grid">
         <div>
           <h2 id="ctaHeading" class="prefooter__title">Siap Mulai Berenang?</h2>
-          <p class="prefooter__desc">Daftarkan calon siswa sekarang. Data langsung masuk ke Portal Admin Belitang Swimming Club untuk penjadwalan latihan.</p>
-          <a href="/admin" class="btn btn--aqua">Buka Portal Admin</a>
+          <p class="prefooter__desc">Daftarkan calon siswa sekarang. Data langsung masuk ke Portal Admin untuk penjadwalan latihan bersama pelatih BSC.</p>
+          <div class="hero__actions">
+            <a href="/admin" class="btn btn--on-dark">Buka Portal Admin</a>
+          </div>
+          <div class="social-row">
+            <a class="social-link" href="https://www.instagram.com/belitangswimmingclub_010122/" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+              <span>@belitangswimmingclub_010122</span>
+            </a>
+            <a class="social-link" href="https://www.tiktok.com/@bsc_disdikbud?_r=1&_t=ZS-9ChxoACCeQ9" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+              <span>TikTok @bsc_disdikbud</span>
+            </a>
+          </div>
         </div>
 
         <form class="reg-card" id="regForm">
@@ -348,28 +327,17 @@
               <input id="regWa" type="tel" required placeholder="0812xxxxxxxx">
             </div>
           </div>
-          <div class="reg-row">
-            <div class="field">
-              <label for="regKelas">Kelas</label>
-              <select id="regKelas">
-                <option value="Reguler">Reguler / Pemula</option>
-                <option value="Fun">Kelas Fun</option>
-                <option value="Prestasi">Privat / Prestasi</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="regPaket">Paket Pilihan</label>
-              <select id="regPaket">
-                <option value="Les Pemula (12 Pertemuan)">Les Pemula (12x) Rp 250.000</option>
-                <option value="Paket 8x Pertemuan">Paket 8x Rp 200.000</option>
-                <option value="Paket Privat (10 Pertemuan)">Paket Privat (10x) Rp 400.000</option>
-                <option value="Paket Privat (1 Pertemuan)">Paket Privat (1x) Rp 50.000</option>
-                <option value="Kelas Fun (1 Pertemuan)">Kelas Fun (1x) Rp 25.000</option>
-                <option value="Kelas Champion (1 Pertemuan)">Kelas Champion (1x) Rp 30.000</option>
-              </select>
-            </div>
+          <div class="field">
+            <label for="regPaket">Pilihan Kelas BSC</label>
+            <select id="regPaket">
+              <option value="Basic">Basic (Rp 250.000)</option>
+              <option value="Pemula">Pemula (Rp 250.000)</option>
+              <option value="Prestasi Fun">Prestasi Fun (Rp 25.000 / 1 pertemuan)</option>
+              <option value="Prestasi Champion">Prestasi Champion (Rp 30.000 / 1 pertemuan)</option>
+              <option value="Private">Private (Rp 50.000 / 1 pertemuan)</option>
+            </select>
           </div>
-          <button type="submit" class="btn btn--aqua" id="regSubmitBtn">Kirim Pendaftaran</button>
+          <button type="submit" class="btn" id="regSubmitBtn">Kirim Pendaftaran</button>
           <p class="reg-status" id="regStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -388,28 +356,25 @@
               <span class="site-brand__sub">Akademi Renang Belitang</span>
             </span>
           </a>
-          <p>Membentuk perenang muda yang berani, sehat, dan berprestasi melalui latihan terarah.</p>
+          <p>Membina perenang muda yang berani, sehat, dan berprestasi di Belitang.</p>
         </div>
 
         <div>
           <h3 class="footer-heading">Navigasi</h3>
           <ul class="footer-list">
             <li><a href="#beranda">Beranda</a></li>
-            <li><a href="#program">Program</a></li>
-            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#kelas">Kelas &amp; Biaya</a></li>
+            <li><a href="#galeri">Galeri</a></li>
             <li><a href="#pelatih">Pelatih</a></li>
             <li><a href="/admin">Portal Admin</a></li>
           </ul>
         </div>
 
         <div>
-          <h3 class="footer-heading">Program</h3>
+          <h3 class="footer-heading">Sosial Media</h3>
           <ul class="footer-list">
-            <li><a href="#harga">Les Pemula 12x</a></li>
-            <li><a href="#harga">Paket 8x Pertemuan</a></li>
-            <li><a href="#harga">Kelas Fun</a></li>
-            <li><a href="#harga">Kelas Privat</a></li>
-            <li><a href="#harga">Kelas Prestasi</a></li>
+            <li><a href="https://www.instagram.com/belitangswimmingclub_010122/" target="_blank" rel="noopener noreferrer">Instagram: @belitangswimmingclub_010122</a></li>
+            <li><a href="https://www.tiktok.com/@bsc_disdikbud?_r=1&_t=ZS-9ChxoACCeQ9" target="_blank" rel="noopener noreferrer">TikTok: @bsc_disdikbud</a></li>
           </ul>
         </div>
 
@@ -430,6 +395,6 @@
     </div>
   </footer>
 
-  <script src="/home.js?v=3"></script>
+  <script src="/home.js?v=4"></script>
 </body>
 </html>
