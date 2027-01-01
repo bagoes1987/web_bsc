@@ -1,0 +1,2217 @@
+{
+  "meta": {
+    "club_name": "Belitang Swimming Club",
+    "seeded_from": "Absen BSC (6).xlsx",
+    "updated_at": "2027-01-01T07:31:52.422Z"
+  },
+  "coaches": [
+    "COACH 1",
+    "COACH 2",
+    "COACH 3",
+    "COACH ALI",
+    "COACH AYU",
+    "COACH DINI",
+    "COACH FRISCHA",
+    "COACH HENGKI",
+    "COACH HERMAWAN",
+    "COACH NINDI",
+    "COACH PRESTASI",
+    "COACH PUTRA",
+    "COACH SATRIA"
+  ],
+  "students": [
+    {
+      "id": "stu-001",
+      "nama": "ABERCIO SHAQUILLE ALTHAFURRAHMAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-002",
+      "nama": "ABIL SHIDQI ARSALAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-003",
+      "nama": "ABIZARD ZEKI HARMA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 9,
+      "catatan": ""
+    },
+    {
+      "id": "stu-004",
+      "nama": "ABIZHAR PUTRA SOLEH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 11,
+      "catatan": ""
+    },
+    {
+      "id": "stu-005",
+      "nama": "ADAM ALFARIZKI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-006",
+      "nama": "ADZKIYA SABHIRA RIZMA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-007",
+      "nama": "ADZRIEL RAFFASYA IRAWADI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-008",
+      "nama": "AGIESHA CAYLA ARRAHMAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-009",
+      "nama": "AHMAD AL FAHAD",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-010",
+      "nama": "AHMAD IZZA AS-SYIFA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-011",
+      "nama": "AHMAD MUWAFIQUL HAQI AL ANWAR",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-012",
+      "nama": "AHMAD RAIHAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-013",
+      "nama": "AHMAD ZIDAN ALHABSY",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-014",
+      "nama": "AKMAL ZIDANE ALFATHAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-015",
+      "nama": "ALBY LUTFI FAHRI TIRTAWINATA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 5,
+      "sisa_pertemuan": -7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-016",
+      "nama": "ALDA KEYSA PUTRI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-017",
+      "nama": "ALDI PRATAMA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 5,
+      "sisa_pertemuan": -2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-018",
+      "nama": "ALESHA NAURA NARESWARI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-019",
+      "nama": "ALFAUZA SAPUTRO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-020",
+      "nama": "ALIF IZZA ATHAFARIZ",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-021",
+      "nama": "ALIFA NAYLA PUTRI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 9,
+      "catatan": ""
+    },
+    {
+      "id": "stu-022",
+      "nama": "ALIKA NAYLA SAFITRI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-023",
+      "nama": "ALMEERA SHAQEENA PRAYOGA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 6,
+      "sisa_pertemuan": -3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-024",
+      "nama": "ALMENDO SINAI MAQDIS",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 11,
+      "catatan": ""
+    },
+    {
+      "id": "stu-025",
+      "nama": "ALYSA RAFANI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-026",
+      "nama": "ALYSSA AMALIA PUTRI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 5,
+      "sisa_pertemuan": -1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-027",
+      "nama": "AMMAR SYAUQI EL AZZAM",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-173",
+      "nama": "ANINDITA AULIA ZAHRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-028",
+      "nama": "ANNISA GHANIA HAFIZAH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-029",
+      "nama": "ARSAKHA RANSI RAJENDRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": -7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-030",
+      "nama": "ARSYAD ALFAHRI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-031",
+      "nama": "ASSYIFA UR RAHMAH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-032",
+      "nama": "ATFAGHA ABIYAZKARAZA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-033",
+      "nama": "ATFREYN IZZIMADA LAGAWA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-034",
+      "nama": "ATHOBARANI RANGGI AKBAR MUSTOFA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 10,
+      "sisa_pertemuan": 250,
+      "catatan": ""
+    },
+    {
+      "id": "stu-035",
+      "nama": "ATIFA RAFANI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-036",
+      "nama": "AUFI ABDURRAHMAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 6,
+      "sisa_pertemuan": -2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-037",
+      "nama": "AYATULLOH MUHAMMAD AL-HUSEIN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-038",
+      "nama": "AZKAYRA OKI RAHAYU",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-040",
+      "nama": "BAGAS KARISAPUTRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-040",
+      "nama": "BALQIS FAIQIHA MAGAZENA WAHONO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": -3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-174",
+      "nama": "BILAL ARTA BASKARA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-041",
+      "nama": "BILAL DAPUNTA GOMES",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 11,
+      "catatan": ""
+    },
+    {
+      "id": "stu-042",
+      "nama": "BILQIS TALITA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": -2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-043",
+      "nama": "BIMA FATHAN AL QADDAFI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 11,
+      "catatan": ""
+    },
+    {
+      "id": "stu-044",
+      "nama": "BISMA FAIQY NUR WAHONO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": -3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-045",
+      "nama": "CALYA ALESHA DIVI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": -9,
+      "catatan": ""
+    },
+    {
+      "id": "stu-046",
+      "nama": "CANTIKA AGLEA PUTRI ANGELA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-047",
+      "nama": "CARRELL AL ADZRIEL",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-048",
+      "nama": "CHATERINE ABINAYA CALISTA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Prestasi",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 30,
+      "catatan": ""
+    },
+    {
+      "id": "stu-049",
+      "nama": "CHINTIA KUSUMA RAMADANI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-050",
+      "nama": "DAMAR ALIF ARRAZZAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-051",
+      "nama": "DANA ARDIANTO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 5,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-052",
+      "nama": "DEA AYU PRATIWI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": -5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-053",
+      "nama": "DELSA PUTRI DAMARA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-054",
+      "nama": "DESYA ALIFYA FARZANA HAKIM",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": -1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-055",
+      "nama": "DEVAL ANDARU BAGASKORO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": -2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-056",
+      "nama": "DIHANNA ASSYABIYA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-057",
+      "nama": "DINDA VALERY RAHMADANI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 6,
+      "sisa_pertemuan": -8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-058",
+      "nama": "DZAKY ZHAFRAN AL SAKHI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-059",
+      "nama": "ELFIRA QUEENZHA NATHANIA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-060",
+      "nama": "ELMEERA HIFZA ANUM",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-061",
+      "nama": "ELVANO PUTRA HUSNA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": -6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-062",
+      "nama": "ELVIRA JIHAN ELSAHADI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-063",
+      "nama": "ELYA AURORA ELSAHADI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-064",
+      "nama": "ELZYAN REZA AL-MICHDAM",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 11,
+      "catatan": ""
+    },
+    {
+      "id": "stu-065",
+      "nama": "FADHIL ARDIAN PUTRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-175",
+      "nama": "FATHIR AFFANDI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-066",
+      "nama": "FATHIYA AULIA NISA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-067",
+      "nama": "FAWZIA ZAAFIRAH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": -2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-068",
+      "nama": "FIARENZA MILOSERDOVA PUJALINGGA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 30,
+      "catatan": ""
+    },
+    {
+      "id": "stu-069",
+      "nama": "FIKRI ADI WIJAYA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-070",
+      "nama": "FRANSISCO BRYAN PRAKASA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Prestasi",
+      "hadir_bulan_ini": 8,
+      "sisa_pertemuan": 240,
+      "catatan": ""
+    },
+    {
+      "id": "stu-071",
+      "nama": "FREDELIN HERWIT EMERY",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Prestasi",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 60,
+      "catatan": ""
+    },
+    {
+      "id": "stu-072",
+      "nama": "HAFIZH FAQIH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-073",
+      "nama": "HANIFA MISHA SHAFANA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-074",
+      "nama": "HASKI ABIMANA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 5,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-075",
+      "nama": "HILYA FATIMAZAHRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-076",
+      "nama": "INSHA NAZIHA ANIDA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": -1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-077",
+      "nama": "IQBAL NAUFAL RADITYA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 9,
+      "catatan": ""
+    },
+    {
+      "id": "stu-078",
+      "nama": "IRSYADUL IBAD",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": -2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-079",
+      "nama": "JENY HENSI JAZIMA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-080",
+      "nama": "JIBRILLIAN BONAS NATASA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 25,
+      "catatan": ""
+    },
+    {
+      "id": "stu-081",
+      "nama": "JUNA KALANDRA AL-FARUQ",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 6,
+      "sisa_pertemuan": -3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-171",
+      "nama": "KAFKA GERALDIN SEPTAMA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Prestasi",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-082",
+      "nama": "KALYA ALESA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-083",
+      "nama": "KATARINA ARSENTIA ARYANTO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-084",
+      "nama": "KEMAS AJI SATRIA JHODY",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-085",
+      "nama": "KENZI ATHALA IRAWAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 11,
+      "catatan": ""
+    },
+    {
+      "id": "stu-086",
+      "nama": "KENZIE YAFIQ RAMADHAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Prestasi",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": 120,
+      "catatan": ""
+    },
+    {
+      "id": "stu-087",
+      "nama": "KENZO ATHARRAZKA SP",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-088",
+      "nama": "KIMORIZ FELLOZA PERMANA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-089",
+      "nama": "LAYLIYAH HIDAYATUNNIKMAH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-090",
+      "nama": "M AZKA DINATA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-091",
+      "nama": "M FAEYZA AL AZZAM",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-092",
+      "nama": "M. ABID AQILA PRANAJA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": -5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-093",
+      "nama": "M. ALTAR ALFARIZI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-094",
+      "nama": "M. ARSYANENDRA PRAWIRANEGARA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 5,
+      "sisa_pertemuan": -5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-095",
+      "nama": "M. RAFA AZKA PUTRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 6,
+      "sisa_pertemuan": 6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-096",
+      "nama": "M.JUAN SAPUTRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-097",
+      "nama": "MEHRUNISA AZZAHRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-098",
+      "nama": "MEHRUNISA NAZIA HELDA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 5,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-099",
+      "nama": "MOZA AMANDA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-100",
+      "nama": "MUHAMAD QUENZI MIRZA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-101",
+      "nama": "MUHAMAD UMAR",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-102",
+      "nama": "MUHAMMAD AHSAN RIZQULLAH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": -1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-103",
+      "nama": "MUHAMMAD AL HUSNA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": -4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-104",
+      "nama": "MUHAMMAD ALI FAUZAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 75,
+      "catatan": ""
+    },
+    {
+      "id": "stu-105",
+      "nama": "MUHAMMAD ALI HASAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 9,
+      "catatan": ""
+    },
+    {
+      "id": "stu-106",
+      "nama": "MUHAMMAD AQILA NUR DAFFA ARYASATYA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 5,
+      "sisa_pertemuan": 125,
+      "catatan": ""
+    },
+    {
+      "id": "stu-107",
+      "nama": "MUHAMMAD ATQA AL HANAN KURNIAWAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": -1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-108",
+      "nama": "MUHAMMAD FAIREL ATHARIZZ CALIEF",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 6,
+      "sisa_pertemuan": 180,
+      "catatan": ""
+    },
+    {
+      "id": "stu-110",
+      "nama": "MUHAMMAD GHIO AL ASHRAF",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 6,
+      "sisa_pertemuan": 6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-110",
+      "nama": "MUHAMMAD HAFIDZ ABDILLAH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": -12,
+      "catatan": ""
+    },
+    {
+      "id": "stu-111",
+      "nama": "MUHAMMAD I'ZAZ MUAZAM",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": -1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-112",
+      "nama": "MUHAMMAD IZZAM AL HUSAINI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-113",
+      "nama": "MUHAMMAD RAFQI ALFARIZI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-114",
+      "nama": "MUHAMMAD RASYID BARQIE",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Prestasi",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 60,
+      "catatan": ""
+    },
+    {
+      "id": "stu-115",
+      "nama": "MUHAMMAD ZAINAL ARIFIN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-116",
+      "nama": "MUHAMMAD ZHIO AL AZRAFF",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-117",
+      "nama": "NAFIA ALMEERA APRIYONI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-118",
+      "nama": "NAJWA KHAIRA YONI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 5,
+      "sisa_pertemuan": 5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-119",
+      "nama": "NARENDRA AKBAR AIRLANGGA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": -2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-120",
+      "nama": "NAURA MAHDANIA PUTRI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 50,
+      "catatan": ""
+    },
+    {
+      "id": "stu-176",
+      "nama": "NAYYARA ALMAHYRA HAFEEZA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-121",
+      "nama": "NIKOLAUS CANELO ALVAREZ",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 9,
+      "catatan": ""
+    },
+    {
+      "id": "stu-122",
+      "nama": "NISA AULYA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-123",
+      "nama": "NURFITRI ANJARWANI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-124",
+      "nama": "NYIMAS FAKHIRAH SHAKILA JHODY",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 5,
+      "catatan": ""
+    },
+    {
+      "id": "stu-125",
+      "nama": "NYOMAN AVELLYNO AMSAL",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-126",
+      "nama": "PASKALIA PRESKA DAVINSA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-127",
+      "nama": "PATRICIA ADARA FREDELLA WIBOWO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": -12,
+      "catatan": ""
+    },
+    {
+      "id": "stu-128",
+      "nama": "PELITA PRISILIA SITIO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Prestasi",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 30,
+      "catatan": ""
+    },
+    {
+      "id": "stu-129",
+      "nama": "PERCHA ADISTY",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 7,
+      "sisa_pertemuan": 210,
+      "catatan": ""
+    },
+    {
+      "id": "stu-130",
+      "nama": "QANIA RISKYA ALMAHIRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-177",
+      "nama": "QANITA HUMAIRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-131",
+      "nama": "QIANA SHAUMA NATASA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": -4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-132",
+      "nama": "QONITA TAKIYYA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-133",
+      "nama": "QUEENSHA ARKANAYA ZARINA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-134",
+      "nama": "QYANDRA MANGGALA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-135",
+      "nama": "RAEA ANELIE LOVISCHIA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-136",
+      "nama": "RAFFAZA CAKRA BUANA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-137",
+      "nama": "RAFIF ARFAN WIRATAMA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 11,
+      "catatan": ""
+    },
+    {
+      "id": "stu-138",
+      "nama": "RAHKA IBRAHIM FIKRI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 50,
+      "catatan": ""
+    },
+    {
+      "id": "stu-139",
+      "nama": "RAHSYA YOFIAN ALDINO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 25,
+      "catatan": ""
+    },
+    {
+      "id": "stu-140",
+      "nama": "RAISSA DZAKIRA RADISTA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-141",
+      "nama": "RAJA REYHAN DAVISQI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-142",
+      "nama": "RANA KAMILA BILQIS",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-143",
+      "nama": "RANIA AUFA NAJWA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-144",
+      "nama": "RASYA ARIYANSA PUTRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-145",
+      "nama": "RASYA FEBRYAN NICHOLAS NABABAN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": -1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-146",
+      "nama": "RASYID JUSTIN AL-FATIH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-147",
+      "nama": "RAZQA KHALIF ALFATIH WIBOWO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-148",
+      "nama": "REIVAN ALFARIZKI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 2,
+      "catatan": ""
+    },
+    {
+      "id": "stu-149",
+      "nama": "RENGGALU PUTRA RIZI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-172",
+      "nama": "RICARD CHRISTIAN ABIMANYU",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Prestasi",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 0,
+      "catatan": ""
+    },
+    {
+      "id": "stu-150",
+      "nama": "RIKY ARDIYANSAH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-151",
+      "nama": "SACHILA MAVISHEA AURORA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-152",
+      "nama": "SAKHA ABIMATA ZAHFA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-153",
+      "nama": "SAKINATUL JANNAH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-154",
+      "nama": "SALSABILA ZULFA SUWANDI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-155",
+      "nama": "SHABBANI MAULAYA SYAKIRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 4,
+      "catatan": ""
+    },
+    {
+      "id": "stu-157",
+      "nama": "SHABIRA RIZKI AZALIA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 11,
+      "catatan": ""
+    },
+    {
+      "id": "stu-157",
+      "nama": "SHAQUEENA BELLA ZHAFIRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 3,
+      "catatan": ""
+    },
+    {
+      "id": "stu-158",
+      "nama": "SHAZIA HUMAIRA SARVATH",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 7,
+      "catatan": ""
+    },
+    {
+      "id": "stu-159",
+      "nama": "SHOFIYA HUMAIRA YUSUF",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 0,
+      "sisa_pertemuan": 6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-160",
+      "nama": "STEFANI NATALIA TORIS",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": -1,
+      "catatan": ""
+    },
+    {
+      "id": "stu-161",
+      "nama": "SULAIMAN UNO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 9,
+      "catatan": ""
+    },
+    {
+      "id": "stu-162",
+      "nama": "VALENT WALTER SALAWE",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 25,
+      "catatan": ""
+    },
+    {
+      "id": "stu-163",
+      "nama": "VICALIA APRIANI",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 8,
+      "catatan": ""
+    },
+    {
+      "id": "stu-164",
+      "nama": "VINCENTIUS TEGAR RAHARJO",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": -10,
+      "catatan": ""
+    },
+    {
+      "id": "stu-165",
+      "nama": "WILLY VAREL SALAWE",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Fun",
+      "hadir_bulan_ini": 1,
+      "sisa_pertemuan": 25,
+      "catatan": ""
+    },
+    {
+      "id": "stu-167",
+      "nama": "WINDA ADIBA SHAKILA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 4,
+      "sisa_pertemuan": -6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-167",
+      "nama": "YOCELINE EDELLWISE",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Prestasi",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 90,
+      "catatan": ""
+    },
+    {
+      "id": "stu-168",
+      "nama": "YUMNA VANIA AZZAHRA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": 6,
+      "catatan": ""
+    },
+    {
+      "id": "stu-169",
+      "nama": "YUPITER MARBUN",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 3,
+      "sisa_pertemuan": -14,
+      "catatan": ""
+    },
+    {
+      "id": "stu-170",
+      "nama": "ZOLA RAESHA ELEANORA",
+      "wali": "",
+      "no_wa": "",
+      "kelas": "Reguler",
+      "hadir_bulan_ini": 2,
+      "sisa_pertemuan": 10,
+      "catatan": ""
+    }
+  ],
+  "invoices": [],
+  "attendance": [
+    {
+      "id": "att-0263",
+      "nama": "MUHAMMAD HAFIDZ ABDILLAH",
+      "tanggal": "2026-12-28",
+      "jam": "07:03:51",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0262",
+      "nama": "YOCELINE EDELLWISE",
+      "tanggal": "2026-12-28",
+      "jam": "07:02:16",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0261",
+      "nama": "ATFAGHA ABIYAZKARAZA",
+      "tanggal": "2026-12-28",
+      "jam": "07:01:39",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0260",
+      "nama": "ATFREYN IZZIMADA LAGAWA",
+      "tanggal": "2026-12-28",
+      "jam": "07:01:35",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0259",
+      "nama": "RAHKA IBRAHIM FIKRI",
+      "tanggal": "2026-12-28",
+      "jam": "07:00:18",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0258",
+      "nama": "ALMEERA SHAQEENA PRAYOGA",
+      "tanggal": "2026-12-28",
+      "jam": "06:59:45",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0257",
+      "nama": "RAHSYA YOFIAN ALDINO",
+      "tanggal": "2026-12-28",
+      "jam": "06:59:41",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0256",
+      "nama": "MEHRUNISA NAZIA HELDA",
+      "tanggal": "2026-12-27",
+      "jam": "16:53:00",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0255",
+      "nama": "ATHOBARANI RANGGI AKBAR MUSTOFA",
+      "tanggal": "2026-12-27",
+      "jam": "16:52:07",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0254",
+      "nama": "MUHAMMAD ZHIO AL AZRAFF",
+      "tanggal": "2026-12-27",
+      "jam": "16:51:48",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0253",
+      "nama": "MUHAMMAD GHIO AL ASHRAF",
+      "tanggal": "2026-12-27",
+      "jam": "16:51:43",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0252",
+      "nama": "MUHAMMAD ZAINAL ARIFIN",
+      "tanggal": "2026-12-27",
+      "jam": "09:49:25",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0251",
+      "nama": "BILQIS TALITA",
+      "tanggal": "2026-12-27",
+      "jam": "09:47:42",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0250",
+      "nama": "ELVIRA JIHAN ELSAHADI",
+      "tanggal": "2026-12-27",
+      "jam": "09:47:39",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0249",
+      "nama": "ELYA AURORA ELSAHADI",
+      "tanggal": "2026-12-27",
+      "jam": "09:47:35",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0248",
+      "nama": "IRSYADUL IBAD",
+      "tanggal": "2026-12-27",
+      "jam": "09:47:30",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0247",
+      "nama": "MUHAMMAD ATQA AL HANAN KURNIAWAN",
+      "tanggal": "2026-12-27",
+      "jam": "08:30:56",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0246",
+      "nama": "ELZYAN REZA AL-MICHDAM",
+      "tanggal": "2026-12-27",
+      "jam": "08:29:04",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0245",
+      "nama": "VICALIA APRIANI",
+      "tanggal": "2026-12-27",
+      "jam": "08:29:01",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0244",
+      "nama": "MUHAMMAD I'ZAZ MUAZAM",
+      "tanggal": "2026-12-27",
+      "jam": "08:28:59",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0243",
+      "nama": "ALESHA NAURA NARESWARI",
+      "tanggal": "2026-12-26",
+      "jam": "21:06:47",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0242",
+      "nama": "ELMEERA HIFZA ANUM",
+      "tanggal": "2026-12-26",
+      "jam": "21:01:14",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0241",
+      "nama": "NAJWA KHAIRA YONI",
+      "tanggal": "2026-12-26",
+      "jam": "21:00:04",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0240",
+      "nama": "AHMAD ZIDAN ALHABSY",
+      "tanggal": "2026-12-26",
+      "jam": "20:59:29",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0239",
+      "nama": "DESYA ALIFYA FARZANA HAKIM",
+      "tanggal": "2026-12-26",
+      "jam": "20:59:04",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0238",
+      "nama": "HANIFA MISHA SHAFANA",
+      "tanggal": "2026-12-26",
+      "jam": "20:58:21",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0237",
+      "nama": "JUNA KALANDRA AL-FARUQ",
+      "tanggal": "2026-12-26",
+      "jam": "20:57:34",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0236",
+      "nama": "ALMEERA SHAQEENA PRAYOGA",
+      "tanggal": "2026-12-26",
+      "jam": "20:51:28",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0235",
+      "nama": "DINDA VALERY RAHMADANI",
+      "tanggal": "2026-12-26",
+      "jam": "20:46:00",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0234",
+      "nama": "RAFFAZA CAKRA BUANA",
+      "tanggal": "2026-12-26",
+      "jam": "16:57:24",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0233",
+      "nama": "YOCELINE EDELLWISE",
+      "tanggal": "2026-12-26",
+      "jam": "16:55:14",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0232",
+      "nama": "MEHRUNISA NAZIA HELDA",
+      "tanggal": "2026-12-26",
+      "jam": "16:53:56",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0231",
+      "nama": "BILAL DAPUNTA GOMES",
+      "tanggal": "2026-12-26",
+      "jam": "16:53:31",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0230",
+      "nama": "ALMENDO SINAI MAQDIS",
+      "tanggal": "2026-12-26",
+      "jam": "16:53:27",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0229",
+      "nama": "ATHOBARANI RANGGI AKBAR MUSTOFA",
+      "tanggal": "2026-12-26",
+      "jam": "16:52:06",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0228",
+      "nama": "MUHAMMAD HAFIDZ ABDILLAH",
+      "tanggal": "2026-12-26",
+      "jam": "16:51:51",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0227",
+      "nama": "CARRELL AL ADZRIEL",
+      "tanggal": "2026-12-26",
+      "jam": "14:17:56",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0264",
+      "nama": "MUHAMMAD RAFQI ALFARIZI",
+      "tanggal": "2026-12-26",
+      "jam": "10:12:53",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0265",
+      "nama": "MUHAMMAD RAFQI ALFARIZI",
+      "tanggal": "2026-12-26",
+      "jam": "10:12:53",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0226",
+      "nama": "JUNA KALANDRA AL-FARUQ",
+      "tanggal": "2026-12-23",
+      "jam": "16:16:38",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0225",
+      "nama": "AZKAYRA OKI RAHAYU",
+      "tanggal": "2026-12-23",
+      "jam": "16:16:19",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0224",
+      "nama": "YUPITER MARBUN",
+      "tanggal": "2026-12-20",
+      "jam": "18:16:16",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0223",
+      "nama": "ATHOBARANI RANGGI AKBAR MUSTOFA",
+      "tanggal": "2026-12-20",
+      "jam": "18:15:52",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0222",
+      "nama": "MUHAMMAD AQILA NUR DAFFA ARYASATYA",
+      "tanggal": "2026-12-20",
+      "jam": "18:15:39",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0221",
+      "nama": "ALBY LUTFI FAHRI TIRTAWINATA",
+      "tanggal": "2026-12-20",
+      "jam": "18:14:54",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0220",
+      "nama": "ATFAGHA ABIYAZKARAZA",
+      "tanggal": "2026-12-20",
+      "jam": "18:14:18",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0219",
+      "nama": "ATFREYN IZZIMADA LAGAWA",
+      "tanggal": "2026-12-20",
+      "jam": "18:14:16",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0218",
+      "nama": "ABERCIO SHAQUILLE ALTHAFURRAHMAN",
+      "tanggal": "2026-12-20",
+      "jam": "18:13:37",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0217",
+      "nama": "MEHRUNISA NAZIA HELDA",
+      "tanggal": "2026-12-20",
+      "jam": "18:09:20",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0216",
+      "nama": "ABIZARD ZEKI HARMA",
+      "tanggal": "2026-12-20",
+      "jam": "18:08:54",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0215",
+      "nama": "QIANA SHAUMA NATASA",
+      "tanggal": "2026-12-20",
+      "jam": "18:08:04",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0214",
+      "nama": "JIBRILLIAN BONAS NATASA",
+      "tanggal": "2026-12-20",
+      "jam": "18:08:02",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0213",
+      "nama": "CANTIKA AGLEA PUTRI ANGELA",
+      "tanggal": "2026-12-20",
+      "jam": "18:06:33",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0212",
+      "nama": "RAEA ANELIE LOVISCHIA",
+      "tanggal": "2026-12-20",
+      "jam": "18:06:25",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0211",
+      "nama": "SACHILA MAVISHEA AURORA",
+      "tanggal": "2026-12-20",
+      "jam": "18:06:18",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0210",
+      "nama": "ALYSSA AMALIA PUTRI",
+      "tanggal": "2026-12-20",
+      "jam": "18:05:21",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0209",
+      "nama": "RAFFAZA CAKRA BUANA",
+      "tanggal": "2026-12-20",
+      "jam": "18:05:19",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0208",
+      "nama": "DINDA VALERY RAHMADANI",
+      "tanggal": "2026-12-20",
+      "jam": "18:05:15",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0207",
+      "nama": "ALMEERA SHAQEENA PRAYOGA",
+      "tanggal": "2026-12-20",
+      "jam": "18:04:08",
+      "keterangan": ""
+    },
+    {
+      "id": "att-0278",
+      "nama": "WINDA ADIBA SHAKILA",
+      "tanggal": "2026-12-20",
+      "jam": "10:33:40",
+      "keterangan": ""
+    }
+  ]
+}

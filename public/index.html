@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belitang Swimming Club: Sistem Invoice &amp; Absensi</title>
+  <meta name="description" content="Sistem administrasi absensi, sisa pertemuan, dan invoice pembayaran les renang Belitang Swimming Club.">
+  <link rel="icon" type="image/png" href="/assets/logo-bsc.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="topbar no-print">
+    <div class="container topbar__inner">
+      <a class="brand" href="#dashboard" id="brandHomeLink">
+        <img class="brand__logo" src="/assets/logo-bsc.png" alt="Logo Belitang Swimming Club" width="48" height="48">
+        <span class="brand__text">
+          <span class="brand__name">Belitang Swimming Club</span>
+          <span class="brand__sub">Administrasi Invoice &amp; Absensi</span>
+        </span>
+      </a>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Menu utama aplikasi">
+        <button type="button" class="nav-tab" role="tab" id="tabBtnDashboard" aria-selected="true" data-tab="dashboard">
+          Ringkasan
+        </button>
+        <button type="button" class="nav-tab" role="tab" id="tabBtnInvoice" aria-selected="false" data-tab="invoice">
+          Buat Invoice
+        </button>
+        <button type="button" class="nav-tab" role="tab" id="tabBtnHistory" aria-selected="false" data-tab="history">
+          Riwayat Invoice <span class="nav-badge" id="badgeHistoryCount">0</span>
+        </button>
+        <button type="button" class="nav-tab" role="tab" id="tabBtnStudents" aria-selected="false" data-tab="students">
+          Siswa &amp; Absensi <span class="nav-badge" id="badgeStudentCount">0</span>
+        </button>
+      </nav>
+
+      <div class="db-pill" id="dbStatusPill" role="status" aria-live="polite">
+        Memeriksa database…
+      </div>
+    </div>
+  </header>
+
+  <main class="container workspace">
+    <!-- ============================================================
+         VIEW 1: RINGKASAN (DASHBOARD)
+         ============================================================ -->
+    <section id="viewDashboard" class="view-panel no-print" aria-labelledby="dashHeading">
+      <div class="club-banner">
+        <div>
+          <h1 id="dashHeading" class="club-banner__title">Kelola absensi, sisa pertemuan, dan invoice dalam satu tempat</h1>
+          <p class="club-banner__desc">Seluruh data siswa, kehadiran harian, dan riwayat pembayaran tersimpan otomatis di database dan siap sinkron ke cloud.</p>
+          <div class="club-banner__actions">
+            <button type="button" class="btn" id="dashCreateInvoiceBtn">Buat Invoice Baru</button>
+            <button type="button" class="btn btn--soft" id="dashOpenStudentsBtn">Catat Absensi Hari Ini</button>
+          </div>
+        </div>
+        <div class="banner-side">
+          <img class="banner-side__logo" src="/assets/logo-bsc.png" alt="Lambang Belitang Swimming Club" width="76" height="76">
+          <div class="banner-side__meta">
+            <span class="banner-side__title">Status Penyimpanan Aktif</span>
+            <span class="banner-side__line" id="bannerDbMode">Menghubungkan ke server lokal…</span>
+            <span class="banner-side__line" id="bannerDbFile">File: data/database.json</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <article class="kpi-card kpi-card--ocean">
+          <span class="kpi-card__label">Total Siswa Terdaftar</span>
+          <strong class="kpi-card__value num" id="kpiTotalStudents">0</strong>
+          <span class="kpi-card__sub">Kelas Reguler, Fun, dan Prestasi</span>
+        </article>
+        <article class="kpi-card kpi-card--coral">
+          <span class="kpi-card__label">Perlu Perpanjang Paket</span>
+          <strong class="kpi-card__value num" id="kpiNeedRenewal">0</strong>
+          <span class="kpi-card__sub">Siswa dengan sisa pertemuan 0 atau minus</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-card__label">Total Pembayaran Masuk</span>
+          <strong class="kpi-card__value num" id="kpiTotalPaid">Rp 0</strong>
+          <span class="kpi-card__sub">Akumulasi invoice Lunas &amp; DP</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-card__label">Sisa Tagihan Berjalan</span>
+          <strong class="kpi-card__value num" id="kpiTotalUnpaid">Rp 0</strong>
+          <span class="kpi-card__sub">Invoice berstatus Belum Lunas &amp; DP</span>
+        </article>
+      </div>
+
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2 class="panel__title">Siswa dengan sisa pertemuan habis atau minus</h2>
+            <p class="panel__sub">Klik Buat Invoice untuk langsung mengisi form tagihan dan kirim ke WhatsApp wali murid.</p>
+          </div>
+          <button type="button" class="btn btn--soft btn--sm" id="dashViewAllStudentsBtn">Lihat semua siswa</button>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Nama Siswa</th>
+                <th>Kelas</th>
+                <th class="text-center">Hadir Bulan Ini</th>
+                <th class="text-center">Sisa Pertemuan</th>
+                <th class="text-right">Aksi Cepat</th>
+              </tr>
+            </thead>
+            <tbody id="dashRenewalBody">
+              <tr><td colspan="5" class="text-center">Memuat data siswa…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 2: BUAT INVOICE + PREVIEW A4 LIVE
+         ============================================================ -->
+    <section id="viewInvoice" class="view-panel" hidden>
+      <div class="invoice-layout">
+        <!-- FORM KIRI -->
+        <div class="panel no-print">
+          <div class="panel__head">
+            <div>
+              <h2 class="panel__title">Form Invoice Pembayaran</h2>
+              <p class="panel__sub">Data tersimpan otomatis ke database saat klik Simpan atau Kirim WhatsApp.</p>
+            </div>
+            <button type="button" class="btn btn--soft btn--sm" id="btnResetForm">Reset Form</button>
+          </div>
+
+          <div class="form-section">
+            <h3 class="form-section__title">Informasi Invoice</h3>
+            <div class="form-grid-2">
+              <div class="field">
+                <label class="field__label" for="invNumber">Nomor Invoice</label>
+                <div class="toolbar">
+                  <input class="input" id="invNumber" type="text" placeholder="BSC-2027-001">
+                  <button type="button" class="btn btn--soft btn--sm" id="btnGenInvNum">Otomatis</button>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="invStatus">Status Pembayaran</label>
+                <select class="select" id="invStatus">
+                  <option value="Belum Lunas">Belum Lunas</option>
+                  <option value="DP">DP (Uang Muka)</option>
+                  <option value="Lunas">Lunas</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="field">
+                <label class="field__label" for="invDate">Tanggal Invoice</label>
+                <input class="input" id="invDate" type="date">
+              </div>
+              <div class="field">
+                <label class="field__label" for="invDueDate">Jatuh Tempo</label>
+                <input class="input" id="invDueDate" type="date">
+              </div>
+              <div class="field" id="dpAmountWrap" hidden>
+                <label class="field__label" for="dpAmount">Nominal DP (Rp)</label>
+                <input class="input" id="dpAmount" type="number" min="0" step="5000" value="0">
+              </div>
+            </div>
+            <label class="toolbar">
+              <input type="checkbox" id="showDueDate" checked>
+              <span class="panel__sub">Tampilkan tanggal jatuh tempo di invoice &amp; pesan WA</span>
+            </label>
+          </div>
+
+          <div class="form-section">
+            <h3 class="form-section__title">Data Siswa &amp; Wali Murid</h3>
+            <div class="form-grid-2">
+              <div class="field autocomplete-wrap">
+                <label class="field__label" for="studentName">Nama Siswa (pilih dari database)</label>
+                <input class="input" id="studentName" type="text" autocomplete="off" placeholder="Ketik nama siswa BSC…">
+                <div class="autocomplete-list" id="studentSuggestions" hidden></div>
+              </div>
+              <div class="field">
+                <label class="field__label" for="lessonPeriod">Periode Les</label>
+                <input class="input" id="lessonPeriod" type="text" placeholder="Contoh: Januari 2027">
+              </div>
+            </div>
+
+            <div class="student-quota-hint" id="selectedStudentHint" hidden>
+              <span id="selectedStudentInfo">Siswa terpilih</span>
+              <span id="selectedStudentQuota">Sisa: 0 pertemuan</span>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field">
+                <label class="field__label" for="parentName">Nama Wali Murid</label>
+                <input class="input" id="parentName" type="text" placeholder="Bapak / Ibu…">
+              </div>
+              <div class="field">
+                <label class="field__label" for="parentPhone">No. WhatsApp Wali</label>
+                <input class="input" id="parentPhone" type="tel" placeholder="0812xxxxxxxx">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3 class="form-section__title">Paket Les Renang</h3>
+            <div class="preset-grid">
+              <button type="button" class="preset-btn" data-preset="Paket Privat (1 Pertemuan)|50000|1">Privat 1x (50rb)</button>
+              <button type="button" class="preset-btn" data-preset="Paket Privat (10 Pertemuan)|400000|10">Privat 10x (400rb)</button>
+              <button type="button" class="preset-btn" data-preset="Les Pemula (12 Pertemuan)|250000|12">Pemula 12x (250rb)</button>
+              <button type="button" class="preset-btn" data-preset="Paket 8x Pertemuan|200000|8">Paket 8x (200rb)</button>
+              <button type="button" class="preset-btn" data-preset="Kelas Fun (1 Pertemuan)|25000|1">Kelas Fun (25rb)</button>
+              <button type="button" class="preset-btn" data-preset="Kelas Champion (1 Pertemuan)|30000|1">Kelas Champion (30rb)</button>
+            </div>
+
+            <div id="itemsContainer" class="form-section" style="padding-bottom:0;margin-bottom:0;border-bottom:0;"></div>
+
+            <div class="toolbar">
+              <button type="button" class="btn btn--soft btn--sm" id="btnAddItemRow">Tambah Baris Paket</button>
+              <div class="field" style="flex:1;min-width:160px;">
+                <label class="field__label" for="addQuota">Tambah Kuota Pertemuan (saat Lunas)</label>
+                <input class="input" id="addQuota" type="number" min="0" value="0" placeholder="Contoh: 12">
+              </div>
+              <div class="field" style="flex:1;min-width:150px;">
+                <label class="field__label" for="discountNominal">Diskon (Rp)</label>
+                <input class="input" id="discountNominal" type="number" min="0" step="5000" value="0">
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3 class="form-section__title">Rekening Transfer &amp; Catatan</h3>
+            <div class="form-grid-3">
+              <div class="field">
+                <label class="field__label" for="bankName">Bank 1</label>
+                <input class="input" id="bankName" type="text" value="SeaBank">
+              </div>
+              <div class="field">
+                <label class="field__label" for="bankAccount">No. Rekening 1</label>
+                <input class="input" id="bankAccount" type="text" value="901596221990">
+              </div>
+              <div class="field">
+                <label class="field__label" for="bankHolder">Atas Nama 1</label>
+                <input class="input" id="bankHolder" type="text" value="Arianto">
+              </div>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="field">
+                <label class="field__label" for="bankName2">Bank 2</label>
+                <input class="input" id="bankName2" type="text" value="BRI">
+              </div>
+              <div class="field">
+                <label class="field__label" for="bankAccount2">No. Rekening 2</label>
+                <input class="input" id="bankAccount2" type="text" value="015201037660501">
+              </div>
+              <div class="field">
+                <label class="field__label" for="bankHolder2">Atas Nama 2</label>
+                <input class="input" id="bankHolder2" type="text" value="Arianto">
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="field">
+                <label class="field__label" for="coachSignature">Penanggung Jawab / Tanda Tangan</label>
+                <input class="input" id="coachSignature" type="text" value="Pengurus Belitang Swimming Club">
+              </div>
+              <div class="field">
+                <label class="field__label" for="notes">Catatan Invoice</label>
+                <input class="input" id="notes" type="text" value="Mohon kirim bukti transfer ke WhatsApp admin Belitang Swimming Club.">
+              </div>
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <button type="button" class="btn" id="btnSaveInvoice">Simpan ke Database</button>
+            <button type="button" class="btn btn--success" id="btnSendWa">Simpan &amp; Kirim WA</button>
+            <button type="button" class="btn btn--ocean" id="btnPrintPdf">Cetak / PDF A4</button>
+            <button type="button" class="btn btn--soft" id="btnCopyWa">Salin Teks WA</button>
+          </div>
+        </div>
+
+        <!-- PREVIEW A4 KANAN -->
+        <div class="preview-sticky">
+          <div class="a4-paper" id="invoicePreviewArea">
+            <div class="a4-header">
+              <div class="a4-brand">
+                <img class="a4-logo" src="/assets/logo-bsc.png" alt="Logo Belitang Swimming Club" width="64" height="64">
+                <div>
+                  <h2 style="font-size:var(--text-xl);color:var(--color-accent-ink);">Belitang Swimming Club</h2>
+                  <p style="font-size:var(--text-xs);color:var(--color-ocean-soft);">Invoice Pembayaran Les Renang</p>
+                </div>
+              </div>
+              <div class="text-right">
+                <div style="font-family:var(--font-display);font-weight:800;font-size:var(--text-lg);" id="prevInvNumber">#BSC-2027-001</div>
+                <span class="pill pill--warn" id="prevStatusBadge">Belum Lunas</span>
+              </div>
+            </div>
+
+            <div class="a4-body">
+              <div class="a4-meta-grid">
+                <div>
+                  <div class="panel__sub">Ditagihkan kepada</div>
+                  <div style="font-weight:800;color:var(--color-ocean-deep);font-size:var(--text-md);" id="prevStudentName">-</div>
+                  <div class="panel__sub">Wali: <span id="prevParentName">-</span></div>
+                  <div class="panel__sub">WA: <span id="prevParentPhone">-</span></div>
+                </div>
+                <div class="text-right">
+                  <div class="panel__sub">Tanggal: <strong id="prevInvDate">-</strong></div>
+                  <div class="panel__sub" id="prevDueDateRow">Jatuh tempo: <strong id="prevInvDueDate">-</strong></div>
+                  <div class="panel__sub">Periode: <strong id="prevLessonPeriod">-</strong></div>
+                </div>
+              </div>
+
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Paket Les Renang</th>
+                      <th class="text-center">Qty</th>
+                      <th class="text-right">Harga</th>
+                      <th class="text-right">Subtotal</th>
+                    </tr>
+                  </thead>
+                  <tbody id="prevItemsBody">
+                    <tr><td colspan="4" class="text-center">Belum ada paket dipilih.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="a4-summary">
+                <div class="a4-summary__row">
+                  <span>Subtotal</span>
+                  <strong class="num" id="prevSubtotal">Rp 0</strong>
+                </div>
+                <div class="a4-summary__row" id="prevDiscountRow" hidden>
+                  <span>Diskon</span>
+                  <strong class="num" id="prevDiscountAmount">- Rp 0</strong>
+                </div>
+                <div class="a4-summary__row a4-summary__total">
+                  <span>Total Tagihan</span>
+                  <span class="num" id="prevGrandTotal">Rp 0</span>
+                </div>
+                <div class="a4-summary__row" id="prevDpRow" hidden>
+                  <span>DP Dibayar</span>
+                  <strong class="num" id="prevDpAmount">- Rp 0</strong>
+                </div>
+                <div class="a4-summary__row">
+                  <span id="prevBalanceLabel">Harus Dibayar</span>
+                  <strong class="num" id="prevBalanceAmount">Rp 0</strong>
+                </div>
+              </div>
+
+              <div class="a4-banks">
+                <div class="a4-bank-box">
+                  <strong id="prevBankName">SeaBank</strong>
+                  <div class="num" style="font-size:var(--text-md);font-weight:800;color:var(--color-ocean-deep);" id="prevBankAccount">901596221990</div>
+                  <div>a.n. <span id="prevBankHolder">Arianto</span></div>
+                </div>
+                <div class="a4-bank-box" id="prevBank2Box">
+                  <strong id="prevBankName2">BRI</strong>
+                  <div class="num" style="font-size:var(--text-md);font-weight:800;color:var(--color-ocean-deep);" id="prevBankAccount2">015201037660501</div>
+                  <div>a.n. <span id="prevBankHolder2">Arianto</span></div>
+                </div>
+              </div>
+
+              <p class="panel__sub" id="prevNotes"></p>
+            </div>
+
+            <div class="a4-footer">
+              <div>
+                <div>Terima kasih atas kepercayaan bergabung bersama Belitang Swimming Club.</div>
+              </div>
+              <div class="text-right">
+                <div id="prevSignDate">-</div>
+                <div style="margin-top:var(--space-lg);font-weight:800;color:var(--color-ocean-deep);" id="prevCoachSignature">Pengurus Belitang Swimming Club</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 3: RIWAYAT INVOICE
+         ============================================================ -->
+    <section id="viewHistory" class="view-panel no-print" hidden>
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2 class="panel__title">Riwayat Invoice Tersimpan</h2>
+            <p class="panel__sub">Semua invoice disimpan langsung ke database dan dapat ditandai Lunas atau dikirim ulang ke WhatsApp.</p>
+          </div>
+          <div class="toolbar">
+            <input class="input" id="historySearch" type="search" placeholder="Cari nomor, nama siswa, wali…" style="width:240px;">
+            <select class="select" id="historyFilterStatus" style="width:160px;">
+              <option value="Semua">Semua Status</option>
+              <option value="Belum Lunas">Belum Lunas</option>
+              <option value="DP">DP</option>
+              <option value="Lunas">Lunas</option>
+            </select>
+            <button type="button" class="btn btn--soft btn--sm" id="btnExportCsv">Export CSV</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>No. Invoice</th>
+                <th>Siswa &amp; Wali</th>
+                <th>Tanggal</th>
+                <th class="text-right">Total</th>
+                <th class="text-right">Sisa Bayar</th>
+                <th class="text-center">Status</th>
+                <th class="text-right">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="historyTableBody">
+              <tr><td colspan="7" class="text-center">Belum ada invoice tersimpan.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VIEW 4: DATA SISWA & ABSENSI
+         ============================================================ -->
+    <section id="viewStudents" class="view-panel no-print" hidden>
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2 class="panel__title">Daftar Siswa &amp; Absensi Harian</h2>
+            <p class="panel__sub">Klik Hadir untuk mencatat absensi hari ini dan otomatis mengurangi 1 sisa pertemuan siswa.</p>
+          </div>
+          <div class="toolbar">
+            <input class="input" id="studentSearch" type="search" placeholder="Cari nama siswa…" style="width:220px;">
+            <select class="select" id="studentFilterClass" style="width:170px;">
+              <option value="Semua">Semua Kelas</option>
+              <option value="Reguler">Reguler</option>
+              <option value="Fun">Fun</option>
+              <option value="Prestasi">Prestasi</option>
+              <option value="Habis">Sisa 0 / Minus</option>
+            </select>
+            <button type="button" class="btn btn--sm" id="btnOpenAddStudent">Tambah Siswa</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Nama Siswa</th>
+                <th>Kelas</th>
+                <th>Wali &amp; No. WA</th>
+                <th class="text-center">Hadir Bulan Ini</th>
+                <th class="text-center">Sisa Pertemuan</th>
+                <th class="text-right">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="studentsTableBody">
+              <tr><td colspan="6" class="text-center">Memuat daftar siswa…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel__head">
+          <div>
+            <h2 class="panel__title">Log Absensi Terbaru</h2>
+            <p class="panel__sub">Riwayat kehadiran terakhir dari database lokal &amp; impor Absen BSC.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Nama Siswa</th>
+                <th>Tanggal</th>
+                <th>Jam</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+            <tbody id="attendanceLogBody">
+              <tr><td colspan="4" class="text-center">Belum ada catatan absensi.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL TAMBAH / EDIT SISWA -->
+  <div class="modal-backdrop no-print" id="studentModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="studentModalTitle">
+      <div class="panel__head" style="margin-bottom:0;">
+        <h2 id="studentModalTitle" class="panel__title">Tambah Siswa Baru</h2>
+        <button type="button" class="icon-btn" id="btnCloseStudentModal" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="studentForm" class="view-panel" style="gap:var(--space-sm);">
+        <input type="hidden" id="stuId">
+        <div class="field">
+          <label class="field__label" for="stuNama">Nama Lengkap Siswa</label>
+          <input class="input" id="stuNama" type="text" required placeholder="Contoh: RAKA PRATAMA">
+        </div>
+        <div class="form-grid-2">
+          <div class="field">
+            <label class="field__label" for="stuKelas">Kelas</label>
+            <select class="select" id="stuKelas">
+              <option value="Reguler">Reguler</option>
+              <option value="Fun">Fun</option>
+              <option value="Prestasi">Prestasi</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="stuSisa">Sisa Pertemuan</label>
+            <input class="input" id="stuSisa" type="number" value="12">
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="field">
+            <label class="field__label" for="stuWali">Nama Wali Murid</label>
+            <input class="input" id="stuWali" type="text" placeholder="Opsional">
+          </div>
+          <div class="field">
+            <label class="field__label" for="stuWa">No. WhatsApp</label>
+            <input class="input" id="stuWa" type="tel" placeholder="08xxxxxxxxxx">
+          </div>
+        </div>
+        <div class="toolbar" style="justify-content:flex-end;margin-top:var(--space-xs);">
+          <button type="button" class="btn btn--soft btn--sm" id="btnCancelStudentModal">Batal</button>
+          <button type="submit" class="btn btn--sm">Simpan Siswa</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer no-print">
+    <div class="container site-footer__inner">
+      <span>Belitang Swimming Club: Sistem Administrasi Invoice &amp; Absensi</span>
+      <span id="footerDbInfo">Siap lokal di laptop &amp; deploy online ke Vercel + Supabase</span>
+    </div>
+  </footer>
+
+  <div class="toast no-print" id="toastEl" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

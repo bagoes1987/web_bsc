@@ -1,0 +1,13 @@
+{
+  "name": "belitang-swimming-club-web",
+  "version": "1.0.0",
+  "description": "Web Aplikasi Administrasi, Absensi & Invoice Pembayaran Belitang Swimming Club",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "python scripts/seed-from-excel.py"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
