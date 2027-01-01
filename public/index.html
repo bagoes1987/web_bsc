@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/home.css?v=7">
+  <link rel="stylesheet" href="/home.css?v=8">
 </head>
 <body>
   <!-- TOP NAVIGATION -->
@@ -52,30 +52,24 @@
   </header>
 
   <main id="beranda">
-    <!-- HERO STAGE WITH FRAMED REAL BSC COLLAGE -->
+    <!-- FULL-BLEED SEAMLESS HERO WITH UNCROPPED ATHLETE & MEDALS -->
     <section class="hero" aria-labelledby="heroHeading">
-      <div class="container hero__content">
-        <div class="hero__grid">
-          <div class="hero__copy">
-            <h1 id="heroHeading" class="hero__title">
-              <span class="hero__title-line">Latih Teknik.</span>
-              <span class="hero__title-line">Bangun Percaya Diri.</span>
-              <span class="hero__title-accent">BSC JUARA!</span>
-            </h1>
-            <p class="hero__lede">Les renang terarah di Belitang dari kelas Basic hingga Prestasi Champion.</p>
-            <div class="hero__actions">
-              <a href="#daftar" class="btn">Daftar Latihan</a>
-              <a href="#kelas" class="btn btn--outline">Lihat Kelas</a>
-            </div>
-          </div>
+      <picture>
+        <source media="(max-width: 48rem)" srcset="/assets/bsc/bsc-24.jpg">
+        <img class="hero__bg" src="/assets/bsc/hero-bsc-wide.jpg" alt="Atlet muda Belitang Swimming Club meraih medali di kolam renang" width="1920" height="860" fetchpriority="high">
+      </picture>
 
-          <div class="hero__visual">
-            <figure class="hero__frame">
-              <img src="/assets/bsc/bsc-24.jpg" alt="Atlet muda Belitang Swimming Club meraih medali di kolam renang" width="1050" height="1400" fetchpriority="high">
-            </figure>
-            <figure class="hero__inset">
-              <img src="/assets/bsc/bsc-16.jpg" alt="Koleksi medali emas, perak, dan perunggu atlet BSC" width="1050" height="1400">
-            </figure>
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <h1 id="heroHeading" class="hero__title">
+            <span class="hero__title-line">Latih Teknik.</span>
+            <span class="hero__title-line">Bangun Percaya Diri.</span>
+            <span class="hero__title-accent">BSC JUARA!</span>
+          </h1>
+          <p class="hero__lede">Les renang terarah di Belitang dari kelas Basic hingga Prestasi Champion.</p>
+          <div class="hero__actions">
+            <a href="#daftar" class="btn">Daftar Latihan</a>
+            <a href="#kelas" class="btn btn--outline">Lihat Kelas</a>
           </div>
         </div>
       </div>
